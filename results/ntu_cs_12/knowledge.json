@@ -1,0 +1,2110 @@
+{
+ "lecture": {
+  "id": "ntu_cs_12",
+  "chunks": 122
+ },
+ "segments": [
+  {
+   "chunk": "ntu_cs_12_001",
+   "start": 0.0,
+   "end": 46.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_002",
+   "start": 42.5,
+   "end": 90.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_003",
+   "start": 79.3,
+   "end": 125.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_004",
+   "start": 121.3,
+   "end": 167.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_005",
+   "start": 165.0,
+   "end": 199.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_006",
+   "start": 196.2,
+   "end": 232.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_007",
+   "start": 229.9,
+   "end": 274.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_008",
+   "start": 272.0,
+   "end": 318.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_009",
+   "start": 316.5,
+   "end": 354.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_010",
+   "start": 353.9,
+   "end": 394.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_011",
+   "start": 391.5,
+   "end": 436.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_012",
+   "start": 434.4,
+   "end": 476.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_013",
+   "start": 473.0,
+   "end": 516.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_014",
+   "start": 513.4,
+   "end": 557.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_015",
+   "start": 555.4,
+   "end": 593.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_016",
+   "start": 590.2,
+   "end": 632.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_017",
+   "start": 629.9,
+   "end": 675.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_018",
+   "start": 672.7,
+   "end": 719.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_019",
+   "start": 717.0,
+   "end": 759.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_020",
+   "start": 753.8,
+   "end": 797.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_021",
+   "start": 796.1,
+   "end": 842.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_022",
+   "start": 840.9,
+   "end": 884.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_023",
+   "start": 879.4,
+   "end": 922.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_024",
+   "start": 917.5,
+   "end": 956.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_025",
+   "start": 954.1,
+   "end": 1002.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_026",
+   "start": 995.6,
+   "end": 1044.1,
+   "label": "class",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_027",
+   "start": 1041.1,
+   "end": 1086.3,
+   "label": "class",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_028",
+   "start": 1084.3,
+   "end": 1127.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_029",
+   "start": 1122.7,
+   "end": 1169.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_030",
+   "start": 1166.3,
+   "end": 1212.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_031",
+   "start": 1207.2,
+   "end": 1247.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_032",
+   "start": 1244.5,
+   "end": 1289.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_033",
+   "start": 1288.0,
+   "end": 1332.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_034",
+   "start": 1329.3,
+   "end": 1371.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_035",
+   "start": 1368.9,
+   "end": 1406.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_036",
+   "start": 1404.4,
+   "end": 1448.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_037",
+   "start": 1444.1,
+   "end": 1477.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_038",
+   "start": 1475.2,
+   "end": 1520.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_039",
+   "start": 1513.4,
+   "end": 1561.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_040",
+   "start": 1558.7,
+   "end": 1610.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_041",
+   "start": 1601.1,
+   "end": 1652.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_042",
+   "start": 1645.4,
+   "end": 1690.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_043",
+   "start": 1689.3,
+   "end": 1751.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_044",
+   "start": 1721.1,
+   "end": 1767.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_045",
+   "start": 1765.5,
+   "end": 1810.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_046",
+   "start": 1809.1,
+   "end": 1852.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_047",
+   "start": 1848.5,
+   "end": 1896.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_048",
+   "start": 1893.7,
+   "end": 1940.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_049",
+   "start": 1937.2,
+   "end": 1982.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_050",
+   "start": 1979.5,
+   "end": 2018.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_051",
+   "start": 2017.1,
+   "end": 2051.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_052",
+   "start": 2047.3,
+   "end": 2089.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_053",
+   "start": 2085.4,
+   "end": 2126.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_054",
+   "start": 2120.4,
+   "end": 2163.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_055",
+   "start": 2159.6,
+   "end": 2200.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_056",
+   "start": 2196.4,
+   "end": 2238.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_057",
+   "start": 2236.4,
+   "end": 2277.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_058",
+   "start": 2274.2,
+   "end": 2320.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_059",
+   "start": 2318.1,
+   "end": 2361.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_060",
+   "start": 2350.6,
+   "end": 2396.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_061",
+   "start": 2392.4,
+   "end": 2433.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_062",
+   "start": 2430.5,
+   "end": 2475.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_063",
+   "start": 2474.4,
+   "end": 2515.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_064",
+   "start": 2512.6,
+   "end": 2556.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_065",
+   "start": 2554.5,
+   "end": 2604.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_066",
+   "start": 2599.3,
+   "end": 2646.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_067",
+   "start": 2643.3,
+   "end": 2689.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_068",
+   "start": 2686.5,
+   "end": 2726.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_069",
+   "start": 2725.8,
+   "end": 2768.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_070",
+   "start": 2766.4,
+   "end": 2809.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_071",
+   "start": 2807.6,
+   "end": 2840.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_072",
+   "start": 2838.6,
+   "end": 2882.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_073",
+   "start": 2878.9,
+   "end": 2924.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_074",
+   "start": 2920.4,
+   "end": 2966.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_075",
+   "start": 2963.8,
+   "end": 3011.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_076",
+   "start": 3008.7,
+   "end": 3054.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_077",
+   "start": 3047.1,
+   "end": 3088.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_078",
+   "start": 3085.2,
+   "end": 3131.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_079",
+   "start": 3129.6,
+   "end": 3164.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_080",
+   "start": 3162.5,
+   "end": 3201.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_081",
+   "start": 3194.6,
+   "end": 3240.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_082",
+   "start": 3236.3,
+   "end": 3272.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_083",
+   "start": 3269.0,
+   "end": 3310.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_084",
+   "start": 3308.0,
+   "end": 3350.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_085",
+   "start": 3348.8,
+   "end": 3387.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_086",
+   "start": 3385.5,
+   "end": 3432.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_087",
+   "start": 3430.9,
+   "end": 3476.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_088",
+   "start": 3474.4,
+   "end": 3521.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_089",
+   "start": 3518.7,
+   "end": 3559.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_090",
+   "start": 3553.0,
+   "end": 3594.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_091",
+   "start": 3592.6,
+   "end": 3640.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_092",
+   "start": 3633.1,
+   "end": 3679.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_093",
+   "start": 3676.4,
+   "end": 3722.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_094",
+   "start": 3720.5,
+   "end": 3765.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_095",
+   "start": 3765.0,
+   "end": 3813.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_096",
+   "start": 3809.5,
+   "end": 3852.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_097",
+   "start": 3847.4,
+   "end": 3893.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_098",
+   "start": 3891.6,
+   "end": 3936.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_099",
+   "start": 3932.9,
+   "end": 3978.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_100",
+   "start": 3975.1,
+   "end": 4019.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_101",
+   "start": 4017.6,
+   "end": 4059.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_102",
+   "start": 4057.4,
+   "end": 4104.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_103",
+   "start": 4100.2,
+   "end": 4135.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_104",
+   "start": 4134.5,
+   "end": 4168.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_105",
+   "start": 4166.6,
+   "end": 4207.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_106",
+   "start": 4205.3,
+   "end": 4247.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_107",
+   "start": 4239.6,
+   "end": 4285.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_108",
+   "start": 4283.6,
+   "end": 4329.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_109",
+   "start": 4328.8,
+   "end": 4374.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_110",
+   "start": 4371.9,
+   "end": 4417.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_111",
+   "start": 4414.2,
+   "end": 4460.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_112",
+   "start": 4457.3,
+   "end": 4500.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_113",
+   "start": 4498.9,
+   "end": 4546.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_114",
+   "start": 4540.4,
+   "end": 4585.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_115",
+   "start": 4580.3,
+   "end": 4626.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_116",
+   "start": 4625.4,
+   "end": 4674.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_117",
+   "start": 4670.2,
+   "end": 4715.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_118",
+   "start": 4712.3,
+   "end": 4757.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_119",
+   "start": 4754.3,
+   "end": 4794.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_120",
+   "start": 4792.4,
+   "end": 4834.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_121",
+   "start": 4832.5,
+   "end": 4879.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "ntu_cs_12_122",
+   "start": 4877.8,
+   "end": 4906.8,
+   "label": "admin",
+   "reviewed": false
+  }
+ ],
+ "topics": [
+  {
+   "id": "t_01",
+   "lecture": "ntu_cs_12",
+   "title": "程式語言的世代與低階語言",
+   "start": 0.0,
+   "end": 318.7,
+   "chunks": [
+    "ntu_cs_12_001",
+    "ntu_cs_12_002",
+    "ntu_cs_12_003",
+    "ntu_cs_12_004",
+    "ntu_cs_12_005",
+    "ntu_cs_12_006",
+    "ntu_cs_12_007",
+    "ntu_cs_12_008"
+   ],
+   "concepts": [
+    "c_03",
+    "c_01",
+    "c_02"
+   ]
+  },
+  {
+   "id": "t_02",
+   "lecture": "ntu_cs_12",
+   "title": "高階程式語言與翻譯方式",
+   "start": 316.5,
+   "end": 675.4,
+   "chunks": [
+    "ntu_cs_12_009",
+    "ntu_cs_12_010",
+    "ntu_cs_12_011",
+    "ntu_cs_12_012",
+    "ntu_cs_12_013",
+    "ntu_cs_12_014",
+    "ntu_cs_12_015",
+    "ntu_cs_12_016",
+    "ntu_cs_12_017"
+   ],
+   "concepts": [
+    "c_03",
+    "c_02",
+    "c_04"
+   ]
+  },
+  {
+   "id": "t_03",
+   "lecture": "ntu_cs_12",
+   "title": "自然語言與正規語言及可攜性",
+   "start": 672.7,
+   "end": 1002.6,
+   "chunks": [
+    "ntu_cs_12_018",
+    "ntu_cs_12_019",
+    "ntu_cs_12_020",
+    "ntu_cs_12_021",
+    "ntu_cs_12_022",
+    "ntu_cs_12_023",
+    "ntu_cs_12_024",
+    "ntu_cs_12_025"
+   ],
+   "concepts": [
+    "c_05",
+    "c_06"
+   ]
+  },
+  {
+   "id": "t_04",
+   "lecture": "ntu_cs_12",
+   "title": "程式語言的分類",
+   "start": 995.6,
+   "end": 1212.2,
+   "chunks": [
+    "ntu_cs_12_026",
+    "ntu_cs_12_027",
+    "ntu_cs_12_028",
+    "ntu_cs_12_029",
+    "ntu_cs_12_030"
+   ],
+   "concepts": [
+    "c_07"
+   ]
+  },
+  {
+   "id": "t_05",
+   "lecture": "ntu_cs_12",
+   "title": "程式語言的四種主要範型",
+   "start": 1207.2,
+   "end": 1561.5,
+   "chunks": [
+    "ntu_cs_12_031",
+    "ntu_cs_12_032",
+    "ntu_cs_12_033",
+    "ntu_cs_12_034",
+    "ntu_cs_12_035",
+    "ntu_cs_12_036",
+    "ntu_cs_12_037",
+    "ntu_cs_12_038",
+    "ntu_cs_12_039"
+   ],
+   "concepts": [
+    "c_08",
+    "c_09",
+    "c_10"
+   ]
+  },
+  {
+   "id": "t_06",
+   "lecture": "ntu_cs_12",
+   "title": "不同程式範型的範例比較",
+   "start": 1558.7,
+   "end": 1896.3,
+   "chunks": [
+    "ntu_cs_12_040",
+    "ntu_cs_12_041",
+    "ntu_cs_12_042",
+    "ntu_cs_12_043",
+    "ntu_cs_12_044",
+    "ntu_cs_12_045",
+    "ntu_cs_12_046",
+    "ntu_cs_12_047"
+   ],
+   "concepts": [
+    "c_11"
+   ]
+  },
+  {
+   "id": "t_07",
+   "lecture": "ntu_cs_12",
+   "title": "物件導向程式設計的特性",
+   "start": 1893.7,
+   "end": 1982.7,
+   "chunks": [
+    "ntu_cs_12_048",
+    "ntu_cs_12_049"
+   ],
+   "concepts": [
+    "c_12"
+   ]
+  },
+  {
+   "id": "t_08",
+   "lecture": "ntu_cs_12",
+   "title": "物件導向程式設計與資料封裝",
+   "start": 1979.5,
+   "end": 2320.4,
+   "chunks": [
+    "ntu_cs_12_050",
+    "ntu_cs_12_051",
+    "ntu_cs_12_052",
+    "ntu_cs_12_053",
+    "ntu_cs_12_054",
+    "ntu_cs_12_055",
+    "ntu_cs_12_056",
+    "ntu_cs_12_057",
+    "ntu_cs_12_058"
+   ],
+   "concepts": [
+    "c_12"
+   ]
+  },
+  {
+   "id": "t_09",
+   "lecture": "ntu_cs_12",
+   "title": "指令式語言的變數與資料型態",
+   "start": 2318.1,
+   "end": 2433.9,
+   "chunks": [
+    "ntu_cs_12_059",
+    "ntu_cs_12_060",
+    "ntu_cs_12_061"
+   ],
+   "concepts": [
+    "c_13"
+   ]
+  },
+  {
+   "id": "t_10",
+   "lecture": "ntu_cs_12",
+   "title": "資料結構與常數",
+   "start": 2430.5,
+   "end": 2646.1,
+   "chunks": [
+    "ntu_cs_12_062",
+    "ntu_cs_12_063",
+    "ntu_cs_12_064",
+    "ntu_cs_12_065",
+    "ntu_cs_12_066"
+   ],
+   "concepts": [
+    "c_14",
+    "c_15",
+    "c_16"
+   ]
+  },
+  {
+   "id": "t_11",
+   "lecture": "ntu_cs_12",
+   "title": "控制流程與註解",
+   "start": 2643.3,
+   "end": 3201.6,
+   "chunks": [
+    "ntu_cs_12_067",
+    "ntu_cs_12_068",
+    "ntu_cs_12_069",
+    "ntu_cs_12_070",
+    "ntu_cs_12_071",
+    "ntu_cs_12_072",
+    "ntu_cs_12_073",
+    "ntu_cs_12_074",
+    "ntu_cs_12_075",
+    "ntu_cs_12_076",
+    "ntu_cs_12_077",
+    "ntu_cs_12_078",
+    "ntu_cs_12_079",
+    "ntu_cs_12_080"
+   ],
+   "concepts": [
+    "c_17",
+    "c_18"
+   ]
+  },
+  {
+   "id": "t_12",
+   "lecture": "ntu_cs_12",
+   "title": "程序呼叫與變數範圍",
+   "start": 3194.6,
+   "end": 3640.1,
+   "chunks": [
+    "ntu_cs_12_081",
+    "ntu_cs_12_082",
+    "ntu_cs_12_083",
+    "ntu_cs_12_084",
+    "ntu_cs_12_085",
+    "ntu_cs_12_086",
+    "ntu_cs_12_087",
+    "ntu_cs_12_088",
+    "ntu_cs_12_089",
+    "ntu_cs_12_090",
+    "ntu_cs_12_091"
+   ],
+   "concepts": [
+    "c_19",
+    "c_20"
+   ]
+  },
+  {
+   "id": "t_13",
+   "lecture": "ntu_cs_12",
+   "title": "參數傳遞方式",
+   "start": 3633.1,
+   "end": 4329.8,
+   "chunks": [
+    "ntu_cs_12_092",
+    "ntu_cs_12_093",
+    "ntu_cs_12_094",
+    "ntu_cs_12_095",
+    "ntu_cs_12_096",
+    "ntu_cs_12_097",
+    "ntu_cs_12_098",
+    "ntu_cs_12_099",
+    "ntu_cs_12_100",
+    "ntu_cs_12_101",
+    "ntu_cs_12_102",
+    "ntu_cs_12_103",
+    "ntu_cs_12_104",
+    "ntu_cs_12_105",
+    "ntu_cs_12_106",
+    "ntu_cs_12_107",
+    "ntu_cs_12_108"
+   ],
+   "concepts": [
+    "c_20",
+    "c_19"
+   ]
+  },
+  {
+   "id": "t_14",
+   "lecture": "ntu_cs_12",
+   "title": "編譯器運作流程與詞法語法分析",
+   "start": 4328.8,
+   "end": 4906.8,
+   "chunks": [
+    "ntu_cs_12_109",
+    "ntu_cs_12_110",
+    "ntu_cs_12_111",
+    "ntu_cs_12_112",
+    "ntu_cs_12_113",
+    "ntu_cs_12_114",
+    "ntu_cs_12_115",
+    "ntu_cs_12_116",
+    "ntu_cs_12_117",
+    "ntu_cs_12_118",
+    "ntu_cs_12_119",
+    "ntu_cs_12_120",
+    "ntu_cs_12_121",
+    "ntu_cs_12_122"
+   ],
+   "concepts": [
+    "c_04",
+    "c_05"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c_01",
+   "name": "機器語言",
+   "aliases": [
+    "Machine Instructions"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_02",
+   "name": "組合語言",
+   "aliases": [
+    "Assembly Language"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_03",
+   "name": "高階程式語言",
+   "aliases": [
+    "High-level Programming Languages"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_04",
+   "name": "編譯器與解譯器",
+   "aliases": [
+    "Compiler & Interpreter",
+    "Compiler"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_05",
+   "name": "正規語言",
+   "aliases": [
+    "Formal Language",
+    "Grammar, Terminal, Non-terminal"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_06",
+   "name": "可攜性",
+   "aliases": [
+    "Portability"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_07",
+   "name": "程序導向程式語言",
+   "aliases": [
+    "Imperative Language"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_08",
+   "name": "物件導向程式語言",
+   "aliases": [
+    "Object-oriented"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_09",
+   "name": "函式導向程式語言",
+   "aliases": [
+    "Functional"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_10",
+   "name": "宣告式程式語言",
+   "aliases": [
+    "Declarative"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_11",
+   "name": "指令式與函式導向的寫法比較",
+   "aliases": [],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_12",
+   "name": "物件導向程式設計",
+   "aliases": [
+    "OOP (object-oriented programming)"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_13",
+   "name": "變數與資料型態",
+   "aliases": [],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_14",
+   "name": "齊質陣列",
+   "aliases": [
+    "Homogeneous Array"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_15",
+   "name": "異質陣列",
+   "aliases": [
+    "Heterogeneous Array"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_16",
+   "name": "字面值與常數",
+   "aliases": [
+    "Literal and Constant"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_17",
+   "name": "流程控制與跳躍指令",
+   "aliases": [
+    "Control Flow and Goto"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_18",
+   "name": "程式碼註解",
+   "aliases": [
+    "Comment"
+   ],
+   "importance": 1,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_19",
+   "name": "程序呼叫與堆疊記憶體",
+   "aliases": [
+    "Calling Procedures",
+    "function and procedure"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_20",
+   "name": "參數傳遞與變數範圍",
+   "aliases": [
+    "Parameters and Variable Scope",
+    "call by value, call by reference, call by address"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  }
+ ],
+ "points": [
+  {
+   "id": "p_001",
+   "concept": "c_03",
+   "topic": "t_01",
+   "text": "第三代開始出現百家爭鳴的高階語言，包含 Fortran、Cobol、Basic、C/C++ 及 Java。",
+   "kind": "example",
+   "chunks": [
+    "ntu_cs_12_003"
+   ],
+   "start": 79.3,
+   "end": 125.8
+  },
+  {
+   "id": "p_002",
+   "concept": "c_01",
+   "topic": "t_01",
+   "text": "第一代程式語言為機器指令。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_003",
+    "ntu_cs_12_004"
+   ],
+   "start": 79.3,
+   "end": 125.8
+  },
+  {
+   "id": "p_003",
+   "concept": "c_02",
+   "topic": "t_01",
+   "text": "第二代程式語言為組合語言。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_003",
+    "ntu_cs_12_005"
+   ],
+   "start": 79.3,
+   "end": 125.8
+  },
+  {
+   "id": "p_004",
+   "concept": "c_01",
+   "topic": "t_01",
+   "text": "機器語言屬於低階語言且高度依賴硬體架構。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_003",
+    "ntu_cs_12_011"
+   ],
+   "start": 79.3,
+   "end": 125.8
+  },
+  {
+   "id": "p_005",
+   "concept": "c_02",
+   "topic": "t_01",
+   "text": "組合語言使用助憶符號來表示運算碼，並允許程式設計師為記憶體位置命名。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_005",
+    "ntu_cs_12_008"
+   ],
+   "start": 165.0,
+   "end": 199.2
+  },
+  {
+   "id": "p_006",
+   "concept": "c_03",
+   "topic": "t_02",
+   "text": "高階語言追求機器獨立性，讓程式設計師不需要過度關心程式在哪一個硬體平台上執行。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_009"
+   ],
+   "start": 316.5,
+   "end": 354.9
+  },
+  {
+   "id": "p_007",
+   "concept": "c_02",
+   "topic": "t_02",
+   "text": "組合語言的一行指令對應到一個機器指令。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_011"
+   ],
+   "start": 391.5,
+   "end": 436.1
+  },
+  {
+   "id": "p_008",
+   "concept": "c_03",
+   "topic": "t_02",
+   "text": "高階語言的一個基本語法原語會對應到若干個機器指令。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_013"
+   ],
+   "start": 473.0,
+   "end": 516.4
+  },
+  {
+   "id": "p_009",
+   "concept": "c_04",
+   "topic": "t_02",
+   "text": "將高階程式語言轉換成機器看得懂的執行檔的過程有編譯器與解譯器兩種方式。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_014"
+   ],
+   "start": 513.4,
+   "end": 557.6
+  },
+  {
+   "id": "p_010",
+   "concept": "c_04",
+   "topic": "t_02",
+   "text": "編譯器將程式碼完整翻譯一次後即可重複執行，執行效率較佳。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_014",
+    "ntu_cs_12_015"
+   ],
+   "start": 513.4,
+   "end": 557.6
+  },
+  {
+   "id": "p_011",
+   "concept": "c_04",
+   "topic": "t_02",
+   "text": "解譯器在每次執行程式時進行即時翻譯，因此執行效率較差但跨平台彈性較好。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_015",
+    "ntu_cs_12_016"
+   ],
+   "start": 555.4,
+   "end": 593.2
+  },
+  {
+   "id": "p_012",
+   "concept": "c_05",
+   "topic": "t_03",
+   "text": "程式語言屬於正規語言，其定義建構在正規文法之上，與結構較雜亂的自然語言有嚴格差異。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_019",
+    "ntu_cs_12_020"
+   ],
+   "start": 717.0,
+   "end": 759.3
+  },
+  {
+   "id": "p_013",
+   "concept": "c_06",
+   "topic": "t_03",
+   "text": "可攜性是指程式語言能夠被攜帶到不同平台上執行的程度。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_021"
+   ],
+   "start": 796.1,
+   "end": 842.5
+  },
+  {
+   "id": "p_014",
+   "concept": "c_06",
+   "topic": "t_03",
+   "text": "如果程式沒有用到作業系統或機器架構的特定功能，透過不同的編譯器就可以在不同平台上執行。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_022",
+    "ntu_cs_12_023",
+    "ntu_cs_12_025"
+   ],
+   "start": 840.9,
+   "end": 884.4
+  },
+  {
+   "id": "p_015",
+   "concept": "c_06",
+   "topic": "t_03",
+   "text": "作業系統或驅動程式等底層程式需要依賴硬體與作業系統架構，因此可攜性較低。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_023",
+    "ntu_cs_12_024"
+   ],
+   "start": 879.4,
+   "end": 922.1
+  },
+  {
+   "id": "p_016",
+   "concept": "c_07",
+   "topic": "t_04",
+   "text": "程式語言大致可分為四大類，其中程序導向又稱為命令式語言。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_029"
+   ],
+   "start": 1122.7,
+   "end": 1169.7
+  },
+  {
+   "id": "p_017",
+   "concept": "c_07",
+   "topic": "t_04",
+   "text": "程序導向語言是發展最早的一支，包含機器語言、Fortran、Cobol、Basic、C、Pascal 等。",
+   "kind": "example",
+   "chunks": [
+    "ntu_cs_12_029"
+   ],
+   "start": 1122.7,
+   "end": 1169.7
+  },
+  {
+   "id": "p_018",
+   "concept": "c_07",
+   "topic": "t_04",
+   "text": "程序導向的思維方式是以步驟指示電腦第一步做什麼、第二步做什麼來完成任務。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_029"
+   ],
+   "start": 1122.7,
+   "end": 1169.7
+  },
+  {
+   "id": "p_019",
+   "concept": "c_08",
+   "topic": "t_05",
+   "text": "物件導向程式語言的思考方式是透過定義基本物件及其繼承關係來組織程式，而不是針對每個按鈕點擊事件寫獨立的程序。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_031",
+    "ntu_cs_12_032"
+   ],
+   "start": 1207.2,
+   "end": 1247.2
+  },
+  {
+   "id": "p_020",
+   "concept": "c_09",
+   "topic": "t_05",
+   "text": "函式導向程式語言把整個程式視為一個函式，接收輸入並產生輸出，並透過子函式的組合來分解問題。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_032",
+    "ntu_cs_12_033"
+   ],
+   "start": 1244.5,
+   "end": 1289.8
+  },
+  {
+   "id": "p_021",
+   "concept": "c_10",
+   "topic": "t_05",
+   "text": "宣告式程式語言要求使用者將問題定義清楚，交由通用的求解器來自動尋找解答。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_034",
+    "ntu_cs_12_037"
+   ],
+   "start": 1329.3,
+   "end": 1371.0
+  },
+  {
+   "id": "p_022",
+   "concept": "c_10",
+   "topic": "t_05",
+   "text": "以計算階乘為例，宣告式語言透過定義零階為一且N階為N乘以N減一階來讓電腦自動遞迴計算。",
+   "kind": "example",
+   "chunks": [
+    "ntu_cs_12_036",
+    "ntu_cs_12_037"
+   ],
+   "start": 1404.4,
+   "end": 1448.7
+  },
+  {
+   "id": "p_023",
+   "concept": "c_11",
+   "topic": "t_06",
+   "text": "指令式程式使用暫存變數與累加來計算結餘，而函式導向程式則使用巢狀函式呼叫來計算總餘額。",
+   "kind": "comparison",
+   "chunks": [
+    "ntu_cs_12_041",
+    "ntu_cs_12_042",
+    "ntu_cs_12_043"
+   ],
+   "start": 1601.1,
+   "end": 1652.0
+  },
+  {
+   "id": "p_024",
+   "concept": "c_11",
+   "topic": "t_06",
+   "text": "Lisp語言的函式呼叫語法採用括號包覆，第一個元素為函式名稱，後面接著其參數。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_043"
+   ],
+   "start": 1689.3,
+   "end": 1751.2
+  },
+  {
+   "id": "p_025",
+   "concept": "c_11",
+   "topic": "t_06",
+   "text": "在計算平均值時，函式導向會套用求總和與計算個數的函式再相除，而指令式則常使用迴圈來累加總和與計數。",
+   "kind": "comparison",
+   "chunks": [
+    "ntu_cs_12_045",
+    "ntu_cs_12_046"
+   ],
+   "start": 1765.5,
+   "end": 1810.8
+  },
+  {
+   "id": "p_026",
+   "concept": "c_12",
+   "topic": "t_07",
+   "text": "物件導向程式設計的核心目的之一是透過資料隱藏來避免重複使用程式時產生不必要的錯誤。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_049",
+    "ntu_cs_12_054"
+   ],
+   "start": 1937.2,
+   "end": 1982.7
+  },
+  {
+   "id": "p_027",
+   "concept": "c_12",
+   "topic": "t_08",
+   "text": "當撰寫大數乘法的類別時，內部的陣列資料若不慎被外部程式碼修改，會導致程式得到非預期的結果。",
+   "kind": "example",
+   "chunks": [
+    "ntu_cs_12_050",
+    "ntu_cs_12_051"
+   ],
+   "start": 1979.5,
+   "end": 2018.5
+  },
+  {
+   "id": "p_028",
+   "concept": "c_12",
+   "topic": "t_08",
+   "text": "使用單一 byte 記憶體來儲存 0 到 1 之間的機率值時，可以節省記憶體空間並避免大型矩陣發生記憶體不足的問題。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_052",
+    "ntu_cs_12_053"
+   ],
+   "start": 2047.3,
+   "end": 2089.6
+  },
+  {
+   "id": "p_029",
+   "concept": "c_12",
+   "topic": "t_08",
+   "text": "封裝確保使用者無法直接存取物件內部的私有成員，只能透過公開的函式窗口來操作。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_055"
+   ],
+   "start": 2159.6,
+   "end": 2200.4
+  },
+  {
+   "id": "p_030",
+   "concept": "c_12",
+   "topic": "t_08",
+   "text": "多型允許相同名稱的函式根據呼叫的實際物件類型來決定要執行哪一個對應的函式。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_056",
+    "ntu_cs_12_057"
+   ],
+   "start": 2196.4,
+   "end": 2238.6
+  },
+  {
+   "id": "p_031",
+   "concept": "c_13",
+   "topic": "t_09",
+   "text": "指令式語言通常需要明確宣告變數及其資料型態，以便電腦根據相同的位元組圖案決定是要解釋為整數還是浮點數。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_059",
+    "ntu_cs_12_060"
+   ],
+   "start": 2318.1,
+   "end": 2361.0
+  },
+  {
+   "id": "p_032",
+   "concept": "c_13",
+   "topic": "t_09",
+   "text": "常見的基本資料型態包含整數、浮點數、字元與布林值。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_061"
+   ],
+   "start": 2392.4,
+   "end": 2433.9
+  },
+  {
+   "id": "p_033",
+   "concept": "c_14",
+   "topic": "t_10",
+   "text": "齊質陣列裡的每一個元素大小都一樣，且解讀方法也都一樣。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_062"
+   ],
+   "start": 2430.5,
+   "end": 2475.8
+  },
+  {
+   "id": "p_034",
+   "concept": "c_15",
+   "topic": "t_10",
+   "text": "結構體可以把不同大小與型態的變數包在一起，稱為異質陣列。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_063"
+   ],
+   "start": 2474.4,
+   "end": 2515.6
+  },
+  {
+   "id": "p_035",
+   "concept": "c_15",
+   "topic": "t_10",
+   "text": "存取結構體成員時，其實是利用指標從結構體的開頭加上位移量來找到該成員的位置。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_064"
+   ],
+   "start": 2512.6,
+   "end": 2556.5
+  },
+  {
+   "id": "p_036",
+   "concept": "c_16",
+   "topic": "t_10",
+   "text": "直接寫在程式碼裡面的數值或字串稱為字面值。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_065"
+   ],
+   "start": 2554.5,
+   "end": 2604.5
+  },
+  {
+   "id": "p_037",
+   "concept": "c_16",
+   "topic": "t_10",
+   "text": "常數有變數命名，但其值不能被改變，且常數不能放在指派運算子的左邊。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_065",
+    "ntu_cs_12_066"
+   ],
+   "start": 2554.5,
+   "end": 2604.5
+  },
+  {
+   "id": "p_038",
+   "concept": "c_17",
+   "topic": "t_11",
+   "text": "goto 指令會破壞程式的結構與架構，因此在現代程式設計中極力建議不要使用。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_070",
+    "ntu_cs_12_071"
+   ],
+   "start": 2766.4,
+   "end": 2809.8
+  },
+  {
+   "id": "p_039",
+   "concept": "c_17",
+   "topic": "t_11",
+   "text": "for 迴圈是前測式迴圈，會在進入迴圈前先進行條件測試，因此不保證迴圈主體一定會被執行一次。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_072",
+    "ntu_cs_12_074",
+    "ntu_cs_12_075"
+   ],
+   "start": 2838.6,
+   "end": 2882.5
+  },
+  {
+   "id": "p_040",
+   "concept": "c_18",
+   "topic": "t_11",
+   "text": "有些文件產生軟體會利用含有雙星號的特殊註解區塊來自動擷取函式資訊並產生說明文件。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_076",
+    "ntu_cs_12_077",
+    "ntu_cs_12_079"
+   ],
+   "start": 3008.7,
+   "end": 3054.1
+  },
+  {
+   "id": "p_041",
+   "concept": "c_19",
+   "topic": "t_12",
+   "text": "函式名稱實際上是一個指標，指向該函式在記憶體中擺放的位置。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_081",
+    "ntu_cs_12_082"
+   ],
+   "start": 3194.6,
+   "end": 3240.3
+  },
+  {
+   "id": "p_042",
+   "concept": "c_19",
+   "topic": "t_12",
+   "text": "函式內部的區域變數會在區域堆疊記憶體中配置固定大小的空間，當程序執行完畢返回時，這些配置的記憶體全部都會被釋放。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_083",
+    "ntu_cs_12_085"
+   ],
+   "start": 3269.0,
+   "end": 3310.5
+  },
+  {
+   "id": "p_043",
+   "concept": "c_19",
+   "topic": "t_12",
+   "text": "如果陣列大小超過編譯器預設給程序的堆疊大小，直接宣告會導致配置失敗，此時需要使用動態配置的區域記憶體或全域記憶體。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_084",
+    "ntu_cs_12_085"
+   ],
+   "start": 3308.0,
+   "end": 3350.1
+  },
+  {
+   "id": "p_044",
+   "concept": "c_20",
+   "topic": "t_12",
+   "text": "區域變數只有在它所包含的大括號之內才有意義，其有效範圍從定義開始到括號結束為止。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_086",
+    "ntu_cs_12_087"
+   ],
+   "start": 3385.5,
+   "end": 3432.0
+  },
+  {
+   "id": "p_045",
+   "concept": "c_20",
+   "topic": "t_12",
+   "text": "程序標頭檔主要在意傳入與傳出參數的型態以及函式名稱，而不在意參數的名稱。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_088",
+    "ntu_cs_12_089"
+   ],
+   "start": 3474.4,
+   "end": 3521.2
+  },
+  {
+   "id": "p_046",
+   "concept": "c_20",
+   "topic": "t_12",
+   "text": "定義程序時宣告的參數稱為形式參數，而呼叫程序時實際傳入的參數稱為實際參數。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_091"
+   ],
+   "start": 3592.6,
+   "end": 3640.1
+  },
+  {
+   "id": "p_047",
+   "concept": "c_20",
+   "topic": "t_13",
+   "text": "正式的程式語言中有名稱傳遞這種方式。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_092"
+   ],
+   "start": 3633.1,
+   "end": 3679.9
+  },
+  {
+   "id": "p_048",
+   "concept": "c_20",
+   "topic": "t_13",
+   "text": "位址傳遞在底層實際作法仍然是值傳遞，只是透過運算子傳遞記憶體位址。",
+   "kind": "derivation",
+   "chunks": [
+    "ntu_cs_12_093",
+    "ntu_cs_12_096",
+    "ntu_cs_12_099"
+   ],
+   "start": 3676.4,
+   "end": 3722.5
+  },
+  {
+   "id": "p_049",
+   "concept": "c_20",
+   "topic": "t_13",
+   "text": "C與C++語言支援值傳遞、位址傳遞與參考傳遞三種方式。",
+   "kind": "application",
+   "chunks": [
+    "ntu_cs_12_093",
+    "ntu_cs_12_101"
+   ],
+   "start": 3676.4,
+   "end": 3722.5
+  },
+  {
+   "id": "p_050",
+   "concept": "c_20",
+   "topic": "t_13",
+   "text": "值傳遞會複製一份變數的值並配置新的記憶體位置給呼叫的變數。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_103"
+   ],
+   "start": 4100.2,
+   "end": 4135.9
+  },
+  {
+   "id": "p_051",
+   "concept": "c_20",
+   "topic": "t_13",
+   "text": "參考傳遞使用參考型態，不配置額外的記憶體位置，只是同一個記憶體位置的另一個名稱。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_106"
+   ],
+   "start": 4205.3,
+   "end": 4247.6
+  },
+  {
+   "id": "p_052",
+   "concept": "c_19",
+   "topic": "t_13",
+   "text": "函數在數學上一定會回傳一個值。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_107",
+    "ntu_cs_12_108"
+   ],
+   "start": 4239.6,
+   "end": 4285.2
+  },
+  {
+   "id": "p_053",
+   "concept": "c_19",
+   "topic": "t_13",
+   "text": "沒有回傳值的程序在某些語言中被視為程序而不是函數。",
+   "kind": "comparison",
+   "chunks": [
+    "ntu_cs_12_108"
+   ],
+   "start": 4283.6,
+   "end": 4329.8
+  },
+  {
+   "id": "p_054",
+   "concept": "c_04",
+   "topic": "t_14",
+   "text": "詞法分析器負責識別原始程式碼中的代幣。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_109",
+    "ntu_cs_12_113"
+   ],
+   "start": 4328.8,
+   "end": 4374.6
+  },
+  {
+   "id": "p_055",
+   "concept": "c_04",
+   "topic": "t_14",
+   "text": "語法分析器負責建立語法樹並辨認運算子與運算元。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_110",
+    "ntu_cs_12_111"
+   ],
+   "start": 4371.9,
+   "end": 4417.4
+  },
+  {
+   "id": "p_056",
+   "concept": "c_04",
+   "topic": "t_14",
+   "text": "編譯器在產生機器指令並輸出目的檔後，需要經過連結才能成為可執行檔。",
+   "kind": "derivation",
+   "chunks": [
+    "ntu_cs_12_112",
+    "ntu_cs_12_113"
+   ],
+   "start": 4457.3,
+   "end": 4500.3
+  },
+  {
+   "id": "p_057",
+   "concept": "c_05",
+   "topic": "t_14",
+   "text": "代數運算式文法可以使用遞迴定義來定義因數、項與運算式。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_115",
+    "ntu_cs_12_116",
+    "ntu_cs_12_119"
+   ],
+   "start": 4580.3,
+   "end": 4626.5
+  },
+  {
+   "id": "p_058",
+   "concept": "c_05",
+   "topic": "t_14",
+   "text": "終端符號代表不能再繼續展開的基本單位，非終端符號代表可以繼續向下展開的語法結構。",
+   "kind": "definition",
+   "chunks": [
+    "ntu_cs_12_120",
+    "ntu_cs_12_121"
+   ],
+   "start": 4792.4,
+   "end": 4834.5
+  }
+ ]
+}

@@ -11,12 +11,16 @@ results/*/frames/
 results/*/chroma_db/
 results/*/audio.wav
 results/_old/
+results/*/frame_pick/*.jpg
+results/**/*_before*
+results/*/_rebuild
+results/logs/
 
 # Secrets
 gemini_key.txt
 
 # Leftovers waiting to be deleted
 _to_delete/
-organize_folder.bat
-organize_log.txt
 library/
+cache/
+work/

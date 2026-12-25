@@ -9,44 +9,62 @@
 
 ## 資料夾結構
 
+先分模組，每個模組裡再依功能分：`code/` 是程式、`run/` 是雙擊執行的批次檔，其他是這個模組的資料。
+
 ```
 rag-video-main/
-├─ README.md、requirements.txt、settings.json、.gitignore
-├─ extract.py、ocr_worker.py、build_chunks.py、add_captions.py、build_db.py   處理影片
-├─ check_gpu.py                檢查有沒有用到 GPU（給測試者用）
-├─ pipeline.py                 一鍵處理影片／整個測試集，記錄時間與記憶體，自動更新影片庫
-├─ build_library.py            把所有影片合併成影片庫 library/
-├─ hybrid.py、rag.py           檢索（BM25 + 向量）與問答核心
-├─ search.py、answer.py        命令列搜尋與問答
-├─ export_dataset.py           匯出課程資料檔 exports/lecture_dataset.json
-├─ evaluation/     eval_search.py（檢索）、eval_answer.py（回答品質）、eval_transcript.py（語音錯字率）、
-│                  testset.json（測試集）、questions/（題目）、references/（官方字幕）、unanswerable.json（拒答題）
-├─ exports/        lecture_dataset.json（課程資料檔）與格式說明
-├─ docs/           CHANGELOG.md（改動紀錄與測試數據）
-├─ tools/          雙擊執行的 .bat；tools/old/ 是測試時用過的一次性檔案
-├─ videos/         影片檔（不上傳 GitHub）
-├─ output/         正在處理的影片（處理完會移到 results/）
-├─ results/        每支影片的結果、testset_report.md、logs/（截圖、資料庫、音訊不上傳）
-└─ library/        影片庫（不上傳，pipeline.py 自動產生）
+├─ README.md、requirements.txt、settings.json（全部參數）、gemini_key.txt（不上傳）
+├─ 1_video/          影片處理：截圖、OCR、語音辨識、錯字修正、切片段、建資料庫
+│   ├─ code/         pipeline.py（一鍵處理）、extract.py、ocr_worker.py、terms.py、pick_frames.py、
+│   │                read_frames.py、build_chunks.py、build_db.py、build_library.py、export_dataset.py、check_gpu.py
+│   └─ run/          run_pipeline.bat、run_read_frames.bat、export_dataset.bat、check_gpu.bat
+├─ 2_search_qa/      檢索與問答
+│   └─ code/         hybrid.py、translate.py、search.py（檢索）；rag.py、answer.py（問答）
+├─ 3_quiz/           知識分層與出題
+│   ├─ code/         knowledge.py、quiz.py
+│   └─ run/          run_quiz.bat
+├─ 4_evaluation/     測試與實驗
+│   ├─ code/         eval_search.py、eval_answer.py、eval_transcript.py、rag_final.py、prepare_testset.py
+│   ├─ run/          run_rag_final.bat、run_answer_eval.bat、run_testset.bat、prepare_testset.bat
+│   ├─ data/         testset.json、questions/（題目）、references/（官方字幕）、unanswerable.json（拒答題）
+│   └─ experiments/  語音、OCR、信心分數的實驗程式
+├─ 5_review/         老師審核錯字
+│   ├─ code/         review.py（列出可能聽錯的詞、記錄老師的決定）、apply_review.py（更新已處理好的影片）
+│   ├─ run/          run_review.bat
+│   ├─ glossary/     術語表，一門課一份，審核後自動寫入
+│   └─ courses.json  哪些影片是同一門課
+├─ docs/             CHANGELOG.md
+├─ videos/           影片檔（不上傳）
+├─ output/           正在處理的影片（處理完會移到 results/）
+├─ results/          每支影片的結果、測試報告、logs/
+├─ library/          影片庫（不上傳，自動產生）
+├─ exports/          給其他組員的課程資料檔
+├─ cache/            翻譯快取（不上傳）
+└─ venv/、ocr_venv/  Python 環境（不上傳，不能搬動）
 ```
+
+所有指令都在 `rag-video-main/` 這一層執行。
 
 ## 檔案說明
 
 | 檔案 | 功能 | 輸入 → 輸出 |
 |---|---|---|
-| `extract.py` | 每隔 `interval` 秒截圖、Whisper 語音轉文字、PaddleOCR 辨識畫面文字（含過濾 logo、亂碼）；`--lang zh` 處理中文影片 | `video.mp4` → `whisper.json`、`ocr.json`、`frames/`、`meta.json` |
+| `1_video/code/extract.py` | 每隔 `interval` 秒截圖、Whisper 語音轉文字、PaddleOCR 辨識畫面文字（含過濾 logo、亂碼）；`--lang zh` 處理中文影片 | `video.mp4` → `whisper.json`、`ocr.json`、`frames/`、`meta.json` |
 | `settings.json` | OCR 過濾、GPU、預處理與分段參數，供 `extract.py` 和 `build_chunks.py` 共用 | — |
-| `build_chunks.py` | 清理、分段（約 45 秒）、對齊（語音與投影片依時間配對） | `whisper.json`、`ocr.json` → `chunks.jsonl` |
-| `add_captions.py` | （選用）用 BLIP 為每個片段的截圖產生描述，補充 OCR 看不到的圖片內容 | `chunks.jsonl` → 更新後的 `chunks.jsonl` |
-| `build_db.py` | 用 BGE-M3 轉成 1024 維向量，存入 Chroma | `chunks.jsonl` → `output/chroma_db/` |
-| `hybrid.py` | 混合檢索：BM25 關鍵字 + BGE-M3 向量，用 RRF 合併排名（供 `search.py`、`answer.py` 使用） | — |
-| `search.py` | 輸入問題，用混合檢索顯示最相關的 3 個影片片段；`--mode vector/bm25/hybrid/compare` 可切換或並排比較 | 問題 → 片段 |
-| `rag.py` | 問答核心 `VideoRAG.ask()`：檢索 → 過濾不相關片段 → Gemini 回 JSON → 程式產生出處 | 問題 → 回答、出處、片段 |
-| `answer.py` | 命令列問答（呼叫 `rag.py`）；`--video` 只問某支影片、`-q` 問一題 | 問題 → 回答與來源 |
-| `build_library.py` | 合併 `results/*/chroma_db` 成 `library/chroma_db`，直接複製向量 | → `library/` |
-| `export_dataset.py` | 匯出逐字稿、投影片文字、片段（含時間）給其他功能使用 | `results/` → `exports/lecture_dataset.json` |
-| `evaluation/eval_answer.py` | 回答品質：正確率、引用正確率、疑似亂編、拒答（評審為 Gemini） | → `results/answer_eval/` |
-| `evaluation/eval_search.py` | 用標好答案的題目比較 vector / bm25 / hybrid 的 Hit@1、Hit@3、MRR | 題目檔 + 資料庫 → `eval_result.md`、`eval_detail.csv` |
+| `1_video/code/build_chunks.py` | 清理、分段（約 45 秒）、對齊（語音與投影片依時間配對） | `whisper.json`、`ocr.json` → `chunks.jsonl` |
+| `1_video/code/build_db.py` | 用 BGE-M3 轉成 1024 維向量，存入 Chroma | `chunks.jsonl` → `output/chroma_db/` |
+| `2_search_qa/code/hybrid.py` | 混合檢索：BM25 關鍵字 + BGE-M3 向量，用 RRF 合併排名（供 `search.py`、`answer.py` 使用） | — |
+| `2_search_qa/code/search.py` | 輸入問題，用混合檢索顯示最相關的 3 個影片片段；`--mode vector/bm25/hybrid/compare` 可切換或並排比較 | 問題 → 片段 |
+| `2_search_qa/code/rag.py` | 問答核心 `VideoRAG.ask()`：檢索 → 過濾不相關片段 → Gemini 回 JSON → 程式產生出處 | 問題 → 回答、出處、片段 |
+| `2_search_qa/code/answer.py` | 命令列問答（呼叫 `rag.py`）；`--video` 只問某支影片、`-q` 問一題 | 問題 → 回答與來源 |
+| `1_video/code/build_library.py` | 合併 `results/*/chroma_db` 成 `library/chroma_db`，直接複製向量 | → `library/` |
+| `1_video/code/export_dataset.py` | 匯出逐字稿、投影片文字、片段（含時間）給其他功能使用 | `results/` → `exports/lecture_dataset.json` |
+| `4_evaluation/code/eval_answer.py` | 回答品質：正確率、引用正確率、疑似亂編、拒答（評審為 Gemini） | → `results/answer_eval/` |
+| `4_evaluation/code/eval_search.py` | 用標好答案的題目比較 vector / bm25 / hybrid 的 Hit@1、Hit@3、MRR | 題目檔 + 資料庫 → `eval_result.md`、`eval_detail.csv` |
+| `5_review/code/review.py` | 老師審核：列出可能聽錯的詞，記錄「對／不對／自己輸入」 | `whisper_raw.json` → `review.json`、術語表 |
+| `5_review/code/apply_review.py` | 把術語表套用到已處理好的影片，不用重跑語音辨識 | → `whisper.json`、`chunks.jsonl`、資料庫 |
+| `3_quiz/code/knowledge.py` | 簡易版知識分層：主題 → 概念 → 知識點（Gemini） | `chunks.jsonl` → `knowledge.json`、`knowledge.md` |
+| `3_quiz/code/quiz.py` | 簡易版出題：四選一選擇題、自動檢查、弱點 | `knowledge.json` → `quiz.json`、`quiz.md` |
 | `.gitignore` | 排除 `venv/`、`output/`、影片、截圖、資料庫與金鑰檔，避免上傳 | — |
 
 `extract.py` 的選項：
@@ -117,7 +135,7 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available(), tor
 
 ## 檢查有沒有用到 GPU
 
-雙擊 `tools/check_gpu.bat`（或 `python check_gpu.py`），會檢查並實際在顯示卡上算一次：
+雙擊 `1_video/run/check_gpu.bat`（或 `python 1_video/code/check_gpu.py`），會檢查並實際在顯示卡上算一次：
 
 | 項目 | 用途 | 正常結果 |
 |---|---|---|
@@ -132,23 +150,22 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available(), tor
 
 ## 執行順序
 
-**處理一支影片（最簡單）：** 把影片放進 `videos/`，打開 `tools/run_pipeline.bat` 修改最上面三行（影片路徑、名稱、語言 `en`/`zh`），再雙擊執行。之前 `output/` 裡的結果會先自動移到 `results/<名稱>/`，紀錄寫在 `results/logs/`。
+**處理一支影片（最簡單）：** 把影片放進 `videos/`，打開 `1_video/run/run_pipeline.bat` 修改最上面三行（影片路徑、名稱、語言 `en`/`zh`），再雙擊執行。之前 `output/` 裡的結果會先自動移到 `results/<名稱>/`，紀錄寫在 `results/logs/`。
 
 **用指令：**
 
 ```
-python pipeline.py videos/lecture.mp4 --name lecture --lang en
-python search.py
-python answer.py
+python 1_video/code/pipeline.py videos/lecture.mp4 --name lecture --lang en
+python 2_search_qa/code/search.py
+python 2_search_qa/code/answer.py
 ```
 
 `pipeline.py` 會依序執行下面三個程式，並把每個步驟的時間、RAM／顯示卡記憶體峰值記到 `output/timings.json`。也可以手動一個一個執行：
 
 ```
-python extract.py videos/lecture.mp4 --lang en     （中文影片用 --lang zh）
-python build_chunks.py lecture                     （片段 id 會是 lecture_001、…）
-python add_captions.py                             （選用，需要時才執行）
-python build_db.py
+python 1_video/code/extract.py videos/lecture.mp4 --lang en     （中文影片用 --lang zh）
+python 1_video/code/build_chunks.py lecture                     （片段 id 會是 lecture_001、…）
+python 1_video/code/build_db.py
 ```
 
 ## 使用 answer.py 前
@@ -160,9 +177,9 @@ set GEMINI_API_KEY=你的金鑰
 ```
 
 ```
-python answer.py                         # 問影片庫裡全部影片
-python answer.py --video mit_prob_l01    # 只問一支
-python answer.py -q "what is the union bound"
+python 2_search_qa/code/answer.py                         # 問影片庫裡全部影片
+python 2_search_qa/code/answer.py --video mit_prob_l01    # 只問一支
+python 2_search_qa/code/answer.py -q "what is the union bound"
 ```
 
 **不要把金鑰寫進程式碼或上傳到 GitHub。**
@@ -192,7 +209,7 @@ python answer.py -q "what is the union bound"
 測試哪種設定在自己的電腦最快（需先有 `output/frames/`）：
 
 ```powershell
-py -3.11 ocr_worker.py --benchmark 8
+py -3.11 1_video/code/ocr_worker.py --benchmark 8
 ```
 
 會列出每種設定的時間、加速倍數，以及辨識文字和原始設定的相似度。
@@ -212,7 +229,7 @@ py -3.11 ocr_worker.py --benchmark 8
 
 ## 測試集與評估
 
-測試集清單在 `evaluation/testset.json`，涵蓋不同語言與影片類型：
+測試集清單在 `4_evaluation/data/testset.json`，涵蓋不同語言與影片類型：
 
 | 名稱 | 類型 | 來源（皆為 CC BY-NC-SA） |
 |---|---|---|
@@ -223,10 +240,10 @@ py -3.11 ocr_worker.py --benchmark 8
 | `ntu_cs_12` | 中文・教室錄影（英文投影片）・82 分鐘 | 臺大開放式課程 計算機概論 第 12 講 |
 | `ntu_zhuangzi_01` | 中文・人文課程 | 臺大開放式課程 正是時候讀莊子 第 1 講 |
 
-- 第一次使用：雙擊 `tools/prepare_testset.bat`，把下載的影片整理進 `videos/` 並建立清單。
-- 執行全部：雙擊 `tools/run_testset.bat`（約數小時）。結果在 `results/testset_report.md` 與 `.csv`：每支影片每個步驟的時間、處理時間 ÷ 影片長度、OCR 次數、記憶體峰值、語音辨識錯誤率、檢索準確度。
+- 第一次使用：雙擊 `4_evaluation/run/prepare_testset.bat`，把下載的影片整理進 `videos/` 並建立清單。
+- 執行全部：雙擊 `4_evaluation/run/run_testset.bat`（約數小時）。結果在 `results/testset_report.md` 與 `.csv`：每支影片每個步驟的時間、處理時間 ÷ 影片長度、OCR 次數、記憶體峰值、語音辨識錯誤率、檢索準確度。
 - 題目格式用 `anchors`（答案在影片中的秒數），評估時自動對應到片段，所以改了切片段的方式題目仍然有效。
-- 語音辨識錯誤率：`evaluation/eval_transcript.py` 與官方字幕比較（英文 WER、中文 CER）。
+- 語音辨識錯誤率：`4_evaluation/code/eval_transcript.py` 與官方字幕比較（英文 WER、中文 CER）。
 
 ## 混合檢索（Hybrid Search）
 
@@ -239,8 +256,8 @@ RRF 分數 = vector_weight / (rrf_k + 向量名次) + bm25_weight / (rrf_k + BM2
 - BM25 的文字直接從 Chroma 資料庫讀出，**不需要重新執行 `build_db.py`**。
 - `answer.py` 保留片段的條件改為：向量距離 ≤ `MAX_DISTANCE` **或** BM25 分數 ≥ `min_bm25`。
 - 可在 `settings.json` 調整：`search_mode`（`hybrid` / `vector` / `bm25`）、`candidates`、`rrf_k`、`vector_weight`、`bm25_weight`、`bm25_k1`、`bm25_b`、`min_bm25`。
-- 比較三種方法：`python search.py --mode compare`
-- 系統化評估：`python evaluation/eval_search.py <題目檔> <資料庫>`，或雙擊 `tools/run_rerank_eval.bat` 評估全部測試影片。
+- 比較三種方法：`python 2_search_qa/code/search.py --mode compare`
+- 系統化評估：`python 4_evaluation/code/eval_search.py <題目檔> <資料庫>`；雙擊 `4_evaluation/run/run_rag_final.bat` 會評估全部測試影片。
 - **繁簡統一**：安裝 `opencc-python-reimplemented` 後，BM25 會把簡體、繁體當成同一個字（OCR 常輸出簡體）。
 - **重新排序（選用，預設關閉）**：`rerank: true` 時，用 `BAAI/bge-reranker-v2-m3` 把問題和候選片段一起讀再重新排名。實測 6 支影片沒有變好（前 3 名 93.3% → 90.8%），在 GTX 1060 上每題多 1～3 秒，所以預設關閉。
 - **影片庫**：`pipeline.py` 處理完會自動執行 `build_library.py`。`search.py`、`answer.py` 預設讀 `library/chroma_db`，可用 `--video` 只搜尋某幾支，或 `--db results/<影片>/chroma_db` 指定單支影片。
@@ -253,11 +270,11 @@ RRF 分數 = vector_weight / (rrf_k + 向量名次) + bm25_weight / (rrf_k + BM2
 4. 程式把 `used_parts` 換成「影片名稱 + 時間」當出處，模型不會編出不存在的時間。
 5. Gemini 遇到 429／500／503 會自動等待重試。
 
-回答品質評估：放好金鑰後雙擊 `tools/run_answer_eval.bat`，結果在 `results/answer_eval/answer_eval.md` 與 `answers.csv`。
+回答品質評估：放好金鑰後雙擊 `4_evaluation/run/run_answer_eval.bat`，結果在 `results/answer_eval/answer_eval.md` 與 `answers.csv`。
 
 ## 課程資料檔（給出考卷等功能）
 
-`exports/lecture_dataset.json` 收錄 6 支影片的片段、逐句逐字稿、投影片文字與時間，不需要安裝本專案就能使用。格式與出題範例見 [exports/README.md](exports/README.md)；處理新影片後雙擊 `tools/export_dataset.bat` 重新產生。
+`exports/lecture_dataset.json` 收錄 6 支影片的片段、逐句逐字稿、投影片文字與時間，不需要安裝本專案就能使用。格式與出題範例見 [exports/README.md](exports/README.md)；處理新影片後雙擊 `1_video/run/export_dataset.bat` 重新產生。
 
 ## 目前限制
 

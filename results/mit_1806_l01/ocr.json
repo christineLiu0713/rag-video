@@ -2,486 +2,906 @@
   {
     "start": 0.0,
     "end": 6.0,
-    "text": "Linear Algebra Lecture #1 W.Gilbert Strang PROFESSOROFMATHEMATICS MASSACHUSETTS INSTITUTE OF TECHNOLOGY"
+    "text": "Linear Algebra\nLecture #1\nW. Gilbert Strang\nPROFESSOR OF MATHEMATICS\nMASSACHUSETTS INSTITUTE OF TECHNOLOGY"
   },
   {
     "start": 9.0,
-    "end": 39.0,
-    "text": "18.06 Linear Algebra TextIntroductionboLiarA hp://web.mit.eu/18.06 Lecture"
+    "end": 105.0,
+    "text": "  htp:/l web.mit.edu/18.06\nLecture 1\nn unear equations,? Knowns\nRow picture\n *Column picture\nMatnx fom"
   },
   {
-    "start": 39.0,
-    "end": 51.0,
-    "text": "18.06 Linear Algebr GilbertStrany http/ web.mit.ew/8.06 Lecture 1"
+    "start": 105.0,
+    "end": 114.0,
+    "text": "us,n Unknowns"
   },
   {
-    "start": 51.0,
-    "end": 57.0,
-    "text": "GilbentStrany htp:// web.mit.elu//8.06 Lectuere"
-  },
-  {
-    "start": 57.0,
-    "end": 60.0,
-    "text": "Title: 18.06 Linear Algebm Body: GlbertStrang htp// web.mt.e Lecture"
-  },
-  {
-    "start": 60.0,
-    "end": 63.0,
-    "text": "hp// web.mit.elu/18.06 Lecture Row picture XColumn picture Matnxtom"
-  },
-  {
-    "start": 63.0,
-    "end": 66.0,
-    "text": ".ecture n linear eguatousn unknouns Rowpicture XColumn pictune Matnxtom"
-  },
-  {
-    "start": 66.0,
-    "end": 69.0,
-    "text": "linear eguatons,n unknoune Pcture Matnxtom"
-  },
-  {
-    "start": 69.0,
-    "end": 72.0,
-    "text": "-ecture linear eguations,n unknons XColumn pictue Matnx fom"
-  },
-  {
-    "start": 72.0,
+    "start": 114.0,
     "end": 117.0,
-    "text": "n linear eguations,n unhnou. picture XColumn p picture Matnxtom"
+    "text": "Row picture\n*Column picture\nMatix for"
   },
   {
     "start": 117.0,
+    "end": 120.0,
+    "text": "n lnedr eyuat\nRow pictun\n*Column pictur\nMataix form"
+  },
+  {
+    "start": 120.0,
     "end": 132.0,
-    "text": "Picture XColumn picture Matnx"
+    "text": "n unedl equations\nRow picture\n*Column picture\nMatix form"
+  },
+  {
+    "start": 132.0,
+    "end": 138.0,
+    "text": "s,n unknowns"
   },
   {
     "start": 138.0,
     "end": 141.0,
-    "text": "atons,nknowns ture Jictune"
+    "text": "lations,n iknows\nture\npicture"
   },
   {
     "start": 141.0,
     "end": 144.0,
-    "text": "tonsn unhnems ture"
+    "text": "tons,n unknams\nsture"
   },
   {
     "start": 144.0,
     "end": 147.0,
-    "text": "eguatons. ceture picturo xtom"
+    "text": "equations. nkuns\npicture\npictur\nxform"
   },
   {
     "start": 147.0,
     "end": 150.0,
-    "text": "ear Agebra tranq"
+    "text": "ear Algebra\nstrang\nhion to Lineachora\n.mit."
   },
   {
     "start": 150.0,
+    "end": 153.0,
+    "text": "gebra"
+  },
+  {
+    "start": 153.0,
+    "end": 156.0,
+    "text": "ebra\near Agebra\nRu/18"
+  },
+  {
+    "start": 156.0,
+    "end": 159.0,
+    "text": "    12x-y= 0\nAlgebra\n/18"
+  },
+  {
+    "start": 159.0,
     "end": 162.0,
-    "text": "ebra 2x-y"
+    "text": "=bra 2x-y= 0"
   },
   {
     "start": 162.0,
     "end": 165.0,
-    "text": "Ru/18.06"
+    "text": "ebra\nYea Agebra\nLu/18.06"
+  },
+  {
+    "start": 165.0,
+    "end": 171.0,
+    "text": "2x-y=0"
   },
   {
     "start": 171.0,
-    "end": 174.0,
-    "text": "ear Algebr 2x-y Stran uchontoLi"
-  },
-  {
-    "start": 174.0,
     "end": 177.0,
-    "text": "lear Algebmn /18.06"
+    "text": "uchion Stra near Algebra ea Agebra 2x-y= 0 -x+2y}=3\n    /18.06"
   },
   {
     "start": 177.0,
     "end": 183.0,
-    "text": "near Algebm 2x-y luchiontoLinea eb.mit,ed"
+    "text": "Strang luction to Lineask near Algebra 2x-y= 0 -x+2y=3\neb.mit.ed\nTure I"
   },
   {
     "start": 183.0,
     "end": 186.0,
-    "text": "Introdiyn t.edu/18.06"
+    "text": "Title: -x+2y=3\nTilbert Srang O6 Linear Algebra 2x-y= 0\n        t.edu/18.06"
   },
   {
     "start": 186.0,
     "end": 189.0,
-    "text": "6Linear Algebra +2y=3 p/ web.mt.ey Lecture1"
+    "text": "ilbert Strang 6 Linear Algebra 2x-y=0\nIntroduction to LieasA\np:ll web.mit.edy\nLecture 1"
+  },
+  {
+    "start": 189.0,
+    "end": 216.0,
+    "text": "= 0\n=3"
+  },
+  {
+    "start": 216.0,
+    "end": 225.0,
+    "text": "Linear Algebra\nStrana oducionto Lif ebr =3\nWeb.mit V18.06\nsture"
   },
   {
     "start": 225.0,
-    "end": 237.0,
-    "text": "near Hgebru"
+    "end": 228.0,
+    "text": "inear Algebra\nluction.\neb.m 0.06"
+  },
+  {
+    "start": 228.0,
+    "end": 246.0,
+    "text": "2x-y = 0"
   },
   {
     "start": 249.0,
-    "end": 252.0,
-    "text": "near Algebr roductiontola web.mt 18.06"
-  },
-  {
-    "start": 252.0,
-    "end": 255.0,
-    "text": "inear Algebra tStrang web.mit.edu cture"
-  },
-  {
-    "start": 255.0,
-    "end": 258.0,
-    "text": "Title: inear Algebr Body: Web.mt cteere"
-  },
-  {
-    "start": 258.0,
     "end": 261.0,
-    "text": "Linear Algebra"
+    "text": "nt Strang roduction to Live Linear Algebra 2x-y=0 +2y=3\nweb.mit\ncture"
   },
   {
     "start": 261.0,
     "end": 264.0,
-    "text": "troduchonto web.mit 8.06 ecteere"
+    "text": "Linear Algebra\nitroductiontoL ert Strana igebra +2y=3\n/ Web.mit 18,06\necture"
   },
   {
     "start": 264.0,
-    "end": 267.0,
-    "text": "18.06"
+    "end": 270.0,
+    "text": "            = 0\n18.06"
   },
   {
     "start": 270.0,
     "end": 276.0,
-    "text": "Row picture /18.06"
+    "text": "               =0 Row picture\n1/18.06"
   },
   {
     "start": 276.0,
+    "end": 282.0,
+    "text": "Row picture"
+  },
+  {
+    "start": 282.0,
     "end": 285.0,
-    "text": "ebra picture"
+    "text": "Title: du/18.01\nebra 2x-y=0 Row picture\n        X="
   },
   {
     "start": 285.0,
-    "end": 288.0,
-    "text": "Title: Aheo Body: _near Algebra picture 18.06"
-  },
-  {
-    "start": 288.0,
-    "end": 294.0,
-    "text": "inear Algebr 2x-y=0 -x+2y=3 Iroduchontng 48.06"
-  },
-  {
-    "start": 297.0,
-    "end": 300.0,
-    "text": "Jebra picture edu/18.06"
-  },
-  {
-    "start": 300.0,
-    "end": 309.0,
-    "text": "Row pictur"
-  },
-  {
-    "start": 309.0,
-    "end": 312.0,
-    "text": "pcture Rebra 18.06"
-  },
-  {
-    "start": 315.0,
-    "end": 318.0,
-    "text": "Hgebra Row picture t.eu"
-  },
-  {
-    "start": 318.0,
     "end": 321.0,
-    "text": "inear Algebra -Strang suchion Neb."
+    "text": "hontoL trana ar Algebra 2x-y=0 -x +2{y=3$ Row picture\n18.06\n                X="
   },
   {
     "start": 321.0,
-    "end": 324.0,
-    "text": "inear Algebra -Strany secliontoLie veb.mit.ed, ture"
-  },
-  {
-    "start": 324.0,
-    "end": 327.0,
-    "text": "picture Strang t.edu/i8.06"
-  },
-  {
-    "start": 327.0,
-    "end": 336.0,
-    "text": "Title: Algebr Body: picture mt.edu/i8.06"
-  },
-  {
-    "start": 336.0,
-    "end": 339.0,
-    "text": "Row pictur"
-  },
-  {
-    "start": 339.0,
-    "end": 342.0,
-    "text": "qebra pciure trana"
-  },
-  {
-    "start": 342.0,
     "end": 348.0,
-    "text": "2x-y picture tSta web.mit.elu cturel"
+    "text": "Strany Linear Algebra 2x-y=0 Row picture\nsduction to Liven\nveb.mit.edy\nture x=5"
   },
   {
     "start": 348.0,
-    "end": 351.0,
-    "text": "Algebr 2x-y=0 tStrany cture"
+    "end": 387.0,
+    "text": "inear Algebra 2x-y=0 Row picturg\n              -x +2y =3\nJeb.mit.elu/18.06\nture 1"
   },
   {
-    "start": 351.0,
-    "end": 354.0,
-    "text": "inear Algebr Strang pctu, veb.mit.elu/i8.06"
+    "start": 393.0,
+    "end": 408.0,
+    "text": "jebra -x +2y =3\n           X="
   },
   {
-    "start": 354.0,
-    "end": 357.0,
-    "text": "2x-y=0 Strang lichonloLil eb.mt.e"
+    "start": 408.0,
+    "end": 420.0,
+    "text": "Title: <D\n2x-y=0 Row pictur/2x-y=0\n  +2y=3\n   X="
   },
   {
-    "start": 357.0,
-    "end": 366.0,
-    "text": "near Algebra 2x-y pictu Strang b.mit.elu/18.06"
-  },
-  {
-    "start": 366.0,
+    "start": 420.0,
     "end": 432.0,
-    "text": "picturk"
+    "text": "Hgebra 2x-y=0\n         =3\nc.edu/18\n       AX=5"
   },
   {
     "start": 432.0,
     "end": 435.0,
-    "text": "ear Algebra Strang chontoLin b.mit.el"
+    "text": "ction to Lin Strang lear Algebra 2x-y=0 =3"
   },
   {
-    "start": 438.0,
+    "start": 435.0,
+    "end": 447.0,
+    "text": "= 0 Row picturge"
+  },
+  {
+    "start": 447.0,
+    "end": 450.0,
+    "text": "ar Algebra\ntrang ion to Line\nmit.ed 5.06"
+  },
+  {
+    "start": 450.0,
+    "end": 456.0,
+    "text": "lear Algebra 2x-y=0\n           +2y =3\nb.mit.edu\ntre 1 x="
+  },
+  {
+    "start": 456.0,
     "end": 510.0,
-    "text": "pictur2x-y=C"
+    "text": "2x-y=0 Row picturg/2x-y=0\n    =3\n  AX=5"
+  },
+  {
+    "start": 510.0,
+    "end": 516.0,
+    "text": "Agebr"
   },
   {
     "start": 519.0,
     "end": 522.0,
-    "text": "now pictu Cang"
+    "text": "Strang rear Algebra 2x-y=0 Row picturg/2x-y=0\nb.mt"
   },
   {
     "start": 522.0,
     "end": 525.0,
-    "text": "mit.e18.06"
+    "text": "trang\nionto Li Agebra\nmit. 18.06"
   },
   {
-    "start": 528.0,
-    "end": 540.0,
-    "text": "nhnowns"
+    "start": 525.0,
+    "end": 531.0,
+    "text": "Inknowns"
   },
   {
-    "start": 540.0,
+    "start": 534.0,
+    "end": 537.0,
+    "text": "gebra 2x-y=0\n         =3\nedu/18.01\n       AX=5"
+  },
+  {
+    "start": 537.0,
     "end": 543.0,
-    "text": "2du/i8.06"
+    "text": "Tar Agebra -x +2y =3\n/18.06\n          AX="
   },
   {
     "start": 543.0,
+    "end": 546.0,
+    "text": "reaAgebra\nedu/18.06\nn unms"
+  },
+  {
+    "start": 546.0,
     "end": 549.0,
-    "text": "edu/18.06"
+    "text": "/18.06\n      x[3]"
   },
   {
     "start": 549.0,
-    "end": 552.0,
-    "text": "56Linear Algcbra 2x-y=0 how pictur2x-y=0 nbent Strang LectureI umn pict latnx"
+    "end": 573.0,
+    "text": "Title: Row pictury 2x-y=0\n6 Linear Algebra 2x-y=0\nilbert Strang\np:/l web.nit.clu/18.06\n Lecture 1 x=5\now picture\nlumn picture\natix fom"
   },
   {
-    "start": 552.0,
-    "end": 555.0,
-    "text": "6Linear Algebra 2x-y=0 how pictur2x-y=0 lbetStrang Lecture owpicture umn picture iatnxtom"
+    "start": 576.0,
+    "end": 579.0,
+    "text": "ations,n nknowns\nture\nicturo"
   },
   {
-    "start": 555.0,
-    "end": 561.0,
-    "text": "Row pictur/2x-y=O 2x-y=0 trang -x+2y=3 imit.elu/i8.06"
+    "start": 582.0,
+    "end": 603.0,
+    "text": "            X =\nus,n unknowns"
   },
   {
-    "start": 561.0,
-    "end": 564.0,
-    "text": "18.06"
-  },
-  {
-    "start": 564.0,
-    "end": 570.0,
-    "text": "pictur2x-y=0 /18.06"
-  },
-  {
-    "start": 570.0,
-    "end": 600.0,
-    "text": "nunknowmg"
-  },
-  {
-    "start": 606.0,
+    "start": 603.0,
     "end": 609.0,
-    "text": "nsnunknoum Combinaten Cylumns"
+    "text": "Title: ya=3\n                X =\nus,n unknowns\nCombination\ncolumns"
   },
   {
     "start": 609.0,
-    "end": 621.0,
-    "text": "linear Conbinatien"
-  },
-  {
-    "start": 621.0,
     "end": 624.0,
-    "text": "LOUS linear Combinatien"
+    "text": "                AX=\natons unknowns\nlinear Combination\nof clumns"
   },
   {
     "start": 624.0,
     "end": 627.0,
-    "text": "Title: unear Combinatien Body: ture eeture picture fomm"
+    "text": "sture 1\nequations,n unk\nicture\npicture near Combination\nof alumns"
   },
   {
     "start": 627.0,
     "end": 630.0,
-    "text": "Title: Jlinear Conbination nREylumns Body: atons,n unknoum Fure icture"
+    "text": "lations,n unknown\nture\nicture linear Combination"
   },
   {
     "start": 630.0,
+    "end": 633.0,
+    "text": "Title: linear Combination of clumns\nrure AX=\nuatio unknows\ncture"
+  },
+  {
+    "start": 633.0,
+    "end": 639.0,
+    "text": "ure I X=\nuations,n unknowns\nture\nform picture of clumns linear Coimbination"
+  },
+  {
+    "start": 639.0,
+    "end": 642.0,
+    "text": "Title: of clumns\n70.00\necture1 X =\n2(equat aus,n unknowns\npict\nlinear Combination"
+  },
+  {
+    "start": 642.0,
+    "end": 645.0,
+    "text": "bination\nAumns"
+  },
+  {
+    "start": 645.0,
+    "end": 648.0,
+    "text": "Title: +y2=\n X=\nCombing\ncolumn"
+  },
+  {
+    "start": 648.0,
+    "end": 651.0,
+    "text": "         AX=\nnKno\nlinear Combination\nof clumns"
+  },
+  {
+    "start": 651.0,
+    "end": 654.0,
+    "text": "t.edu/18.061\nlinear Combination"
+  },
+  {
+    "start": 654.0,
+    "end": 657.0,
+    "text": "Lous,nunk\nCombination"
+  },
+  {
+    "start": 657.0,
+    "end": 660.0,
+    "text": "Lons,n unkn\ninear Combination\nof clumns"
+  },
+  {
+    "start": 660.0,
+    "end": 678.0,
+    "text": "      X =\nlinear Combinat\nof clumns"
+  },
+  {
+    "start": 678.0,
+    "end": 687.0,
+    "text": "knowns\nlinear"
+  },
+  {
+    "start": 687.0,
+    "end": 690.0,
+    "text": "Title: linear\nnowns\nColz"
+  },
+  {
+    "start": 690.0,
+    "end": 696.0,
+    "text": "Title: x[1+\nnowns\nlineay"
+  },
+  {
+    "start": 696.0,
+    "end": 702.0,
+    "text": "snowns\nof alumns linear Combination Col 1"
+  },
+  {
+    "start": 702.0,
+    "end": 732.0,
+    "text": "Title: linear equatio n unknous linear Combination of alumns\nLecture\nRow picte\nColumn\nMatnx"
+  },
+  {
+    "start": 732.0,
+    "end": 738.0,
+    "text": "lations,n unowns\nture\npicture"
+  },
+  {
+    "start": 738.0,
+    "end": 741.0,
+    "text": "lear ear Cal"
+  },
+  {
+    "start": 741.0,
+    "end": 744.0,
+    "text": "near Algebra 2x-y=0 Row pictu/ 2x-y=0\nNeb.mit.celu/18.06\nture 1 X=\naquations,n us\nicture\npicture\n,tom ear Coubination"
+  },
+  {
+    "start": 744.0,
+    "end": 750.0,
+    "text": "ear Algelra 2x-y=0 Row pictur/2x-y=0\n.mit.cdlu/18.06\n                x=\natous,n unknowms\nictute linear Coubing\nCol 1"
+  },
+  {
+    "start": 750.0,
+    "end": 756.0,
+    "text": " AX=\near Combination\nof clumns"
+  },
+  {
+    "start": 756.0,
+    "end": 768.0,
+    "text": "Title: 1+\nlinear Com\nof caly"
+  },
+  {
+    "start": 768.0,
+    "end": 774.0,
+    "text": "linear Combing"
+  },
+  {
+    "start": 774.0,
+    "end": 777.0,
+    "text": "linear Combiy of caluy"
+  },
+  {
+    "start": 777.0,
+    "end": 783.0,
+    "text": "Combination\nclumns"
+  },
+  {
+    "start": 783.0,
+    "end": 804.0,
+    "text": "                +2 Column ?\nlinear Combination\nof alumns"
+  },
+  {
+    "start": 804.0,
+    "end": 807.0,
+    "text": "Title: 1+\n                +2 Columm 2\nlinger Combination"
+  },
+  {
+    "start": 807.0,
+    "end": 810.0,
+    "text": "of alumns ear Cambination"
+  },
+  {
+    "start": 810.0,
+    "end": 816.0,
+    "text": "   AX=5\n                +2 Colum 2\nlinear Combination\nof clumns"
+  },
+  {
+    "start": 816.0,
+    "end": 825.0,
+    "text": "Title: 1[]\n   X=\n          +2\nlinear"
+  },
+  {
+    "start": 825.0,
     "end": 834.0,
-    "text": "Rinear Combinatien"
+    "text": "          X=\nowns/\nrear Combination\nof alumns"
   },
   {
     "start": 834.0,
     "end": 837.0,
-    "text": "linear Combinatien oFcumns"
+    "text": "  x=\nlinear Combination"
   },
   {
     "start": 837.0,
-    "end": 843.0,
-    "text": "linear Conbinatien"
+    "end": 840.0,
+    "text": "Title: linear Combination\n   x=\nowns"
   },
   {
-    "start": 843.0,
+    "start": 840.0,
     "end": 846.0,
-    "text": "Colwun2 Linear Cone"
+    "text": "     X=\nlinea bination"
   },
   {
     "start": 846.0,
+    "end": 849.0,
+    "text": "     x=\n                +2 Colun 2\nlinear Cgmbi"
+  },
+  {
+    "start": 849.0,
     "end": 852.0,
-    "text": "liunear Comby"
+    "text": "      X =\nline abination"
   },
   {
     "start": 852.0,
     "end": 855.0,
-    "text": "linear Conbinatien ofaumns"
+    "text": "         x=\nouns\nlinear Combination\nof alumns"
   },
   {
     "start": 855.0,
     "end": 858.0,
-    "text": "linear"
+    "text": "trons,ninowns\nlinear"
   },
   {
     "start": 858.0,
     "end": 861.0,
-    "text": "nRar Combino columns"
+    "text": "n unknowne\nfinear Combinal\nof columns"
   },
   {
     "start": 861.0,
+    "end": 867.0,
+    "text": "inknowns\nnear Combinatio\nof calumns"
+  },
+  {
+    "start": 867.0,
+    "end": 870.0,
+    "text": "inknowns"
+  },
+  {
+    "start": 870.0,
+    "end": 873.0,
+    "text": "knownc\nnear Combinatio\nof clumns"
+  },
+  {
+    "start": 873.0,
+    "end": 876.0,
+    "text": "knowns\nCombinatio\numns"
+  },
+  {
+    "start": 876.0,
+    "end": 882.0,
+    "text": "us,n unknowns\nlinear Combinat\nof clumns"
+  },
+  {
+    "start": 882.0,
+    "end": 885.0,
+    "text": "is,nnowns\nlinear Combinati\nof calumns"
+  },
+  {
+    "start": 885.0,
+    "end": 888.0,
+    "text": "nunks\nRear Combinatio\nof columns"
+  },
+  {
+    "start": 888.0,
+    "end": 891.0,
+    "text": "unknowns\nGinear Combina\nof clumns"
+  },
+  {
+    "start": 891.0,
+    "end": 894.0,
+    "text": "n unknowns\nlinear"
+  },
+  {
+    "start": 894.0,
+    "end": 897.0,
+    "text": "equations,n unk ons\npicture\nix for on picture linear"
+  },
+  {
+    "start": 897.0,
+    "end": 900.0,
+    "text": "AX=5\n                +2 colum?2\nCombination\nalumns"
+  },
+  {
+    "start": 900.0,
+    "end": 906.0,
+    "text": "AX=\n         +2 Colunn 2"
+  },
+  {
+    "start": 906.0,
+    "end": 909.0,
+    "text": "Title: 1+\nAX=\n                +2 Column?\nCombination\nalunns"
+  },
+  {
+    "start": 909.0,
+    "end": 912.0,
+    "text": "ations,r unknowns\nlinear"
+  },
+  {
+    "start": 912.0,
     "end": 915.0,
-    "text": "Combinote Icalumns"
+    "text": "tions,n Unous\nsture linear Com"
   },
   {
     "start": 915.0,
+    "end": 918.0,
+    "text": "lations, nknowns\nture\nicture"
+  },
+  {
+    "start": 918.0,
     "end": 921.0,
-    "text": "Title: linear Body: atons,en nhnowms Fure"
+    "text": "linear Comb\nof colum"
   },
   {
     "start": 921.0,
     "end": 924.0,
-    "text": "nhnowns Combinaten calumns"
+    "text": "Title: of clumns\ninknowns\nar Combination"
   },
   {
     "start": 924.0,
     "end": 927.0,
-    "text": "Title: linear Body: Combir Yumn"
+    "text": ">us,nunkn\nlinear Combir\nof column"
   },
   {
     "start": 927.0,
-    "end": 999.0,
-    "text": "nunhnowms linear"
+    "end": 933.0,
+    "text": "Title: linear\nequation unknowns\npictur"
   },
   {
-    "start": 1005.0,
+    "start": 933.0,
+    "end": 981.0,
+    "text": "2x-y = 0\nx+2y-z=-1"
+  },
+  {
+    "start": 981.0,
+    "end": 987.0,
+    "text": "2x-y\n-x+2y-z=-1\n  -3y+4z=4"
+  },
+  {
+    "start": 987.0,
+    "end": 1002.0,
+    "text": "2 Colun 2"
+  },
+  {
+    "start": 1002.0,
+    "end": 1014.0,
+    "text": "2x-y\n -x+2y-z=-1\n p-3y+4z= 4\nA="
+  },
+  {
+    "start": 1014.0,
     "end": 1017.0,
-    "text": "2x-y -x+2y -39+4t=4"
+    "text": "2x-y\n-x+2y-z=-1"
   },
   {
     "start": 1017.0,
+    "end": 1020.0,
+    "text": "2x-y\n-x+2y-z=-1\nB-38+z=4"
+  },
+  {
+    "start": 1020.0,
+    "end": 1077.0,
+    "text": "Title: 2x-y\n-x+2y-z=-1\nA="
+  },
+  {
+    "start": 1077.0,
+    "end": 1128.0,
+    "text": "2x-y Row picture\n-x+2y j-z =-1"
+  },
+  {
+    "start": 1128.0,
+    "end": 1134.0,
+    "text": "Row picture\n-2=-1\n    b="
+  },
+  {
+    "start": 1134.0,
+    "end": 1149.0,
+    "text": "2x-y Row picture\n-x+2y-z=-1"
+  },
+  {
+    "start": 1149.0,
+    "end": 1158.0,
+    "text": "Row picture"
+  },
+  {
+    "start": 1170.0,
+    "end": 1269.0,
+    "text": "Title: 2x=y =0\nRow picture\n-x+2y-z=-1"
+  },
+  {
+    "start": 1281.0,
+    "end": 1284.0,
+    "text": "Title: Row picture\n=-1\n=4"
+  },
+  {
+    "start": 1284.0,
+    "end": 1410.0,
+    "text": "2x-y Row picture\n-x+2y-z=-1\n       b="
+  },
+  {
+    "start": 1410.0,
+    "end": 1500.0,
+    "text": "-x+2y-z=-1\n     +4t=4\n        b="
+  },
+  {
+    "start": 1500.0,
+    "end": 1509.0,
+    "text": "-x+2y-z=-1\n     +97=\n         b=\n $x=0y=0z=1"
+  },
+  {
+    "start": 1509.0,
+    "end": 1512.0,
+    "text": "-x+2y-z=-1\n x=0y=0="
+  },
+  {
+    "start": 1512.0,
+    "end": 1524.0,
+    "text": "-x+2y-z=-1\n x=0y=02=1"
+  },
+  {
+    "start": 1524.0,
+    "end": 1527.0,
+    "text": "-x+2y-z=-1\n  y=0z=1"
+  },
+  {
+    "start": 1527.0,
+    "end": 1530.0,
+    "text": "-x+2y -2=-1\n x=0y=0z=1"
+  },
+  {
+    "start": 1530.0,
+    "end": 1593.0,
+    "text": "$y=0 2x-y =O\n        -x+2y =-1\n         X=0"
+  },
+  {
+    "start": 1593.0,
+    "end": 1626.0,
+    "text": "$y=0 2x=y =0 aR Row picture\n        -x+2y-z=-1\nQumn2\n           $=0y=02=1"
+  },
+  {
+    "start": 1626.0,
+    "end": 1629.0,
+    "text": "Title: b=\n$y=0$ Row picture\n                2=1"
+  },
+  {
+    "start": 1629.0,
+    "end": 1638.0,
+    "text": "Title: b=\n$y=0$ 2x-y Row picture\n          -x+2y-2=-1\n          A=\nQumn2\n           $x=1y=1z=0$"
+  },
+  {
+    "start": 1638.0,
+    "end": 1644.0,
+    "text": "Colunn 2\n             X= $y="
+  },
+  {
+    "start": 1644.0,
+    "end": 1647.0,
+    "text": "$y=0 2x-y Row picture\n              +y\n         A= b="
+  },
+  {
+    "start": 1647.0,
+    "end": 1650.0,
+    "text": "$y=0 Row picture\n         A= b="
+  },
+  {
+    "start": 1650.0,
+    "end": 1665.0,
+    "text": "$y=0$ 2x-y Row picture\n        -x+2y -2=-1\n        A= b=\n         $x=1y=1$"
+  },
+  {
+    "start": 1665.0,
+    "end": 1677.0,
+    "text": "Colunn ?"
+  },
+  {
+    "start": 1677.0,
+    "end": 1683.0,
+    "text": "2x-y Row picture\n-x+2y-z=-1\n $x=1y=1z=0"
+  },
+  {
+    "start": 1683.0,
+    "end": 1689.0,
+    "text": "+2 Colu"
+  },
+  {
+    "start": 1689.0,
+    "end": 1695.0,
+    "text": "2x-y =0 a Row picture\n-x+2y-z=-1\n $x=1$y=1"
+  },
+  {
+    "start": 1695.0,
+    "end": 1698.0,
+    "text": "Can F solve"
+  },
+  {
+    "start": 1698.0,
+    "end": 1707.0,
+    "text": "Can I solin Ax=b for every b?"
+  },
+  {
+    "start": 1707.0,
     "end": 1710.0,
-    "text": "2x-y tYt= Y"
+    "text": "$x=1y=1z"
+  },
+  {
+    "start": 1713.0,
+    "end": 1719.0,
+    "text": "Can I Solve Ax=b for every b?"
+  },
+  {
+    "start": 1719.0,
+    "end": 1722.0,
+    "text": "y =1z="
   },
   {
     "start": 1725.0,
-    "end": 1734.0,
-    "text": "Can I slve Ax=b fr everg b?"
+    "end": 1731.0,
+    "text": "  ComI solve Ax=b Gor everyg b?\nDoth Line"
   },
   {
-    "start": 1734.0,
-    "end": 1740.0,
-    "text": "Can  slve Ax=l r ever b Dothe linear Combsn"
+    "start": 1731.0,
+    "end": 1752.0,
+    "text": "  Can I solve Ax=b forevery b\nDo the linear Combs. of The crlumns\nfill 3-D Space?"
   },
   {
-    "start": 1740.0,
-    "end": 1743.0,
-    "text": "Can I solve Ax=b for everg b Dothe line combs.The crluuns"
+    "start": 1755.0,
+    "end": 1758.0,
+    "text": "Doth"
   },
   {
-    "start": 1743.0,
+    "start": 1761.0,
     "end": 1773.0,
-    "text": "Can I solve Ax=b for every b Dothe linear Combs.s Mme crlumns fill3-D Space"
+    "text": "   Can I solve Ax=b for every b\nDo the linear Combs. of The crlumns\nfill 3-D Space?"
+  },
+  {
+    "start": 1773.0,
+    "end": 1794.0,
+    "text": "Title: A=\nDo H\nZ="
+  },
+  {
+    "start": 1794.0,
+    "end": 1797.0,
+    "text": "Can I sle Axcb\nDothe Linear Canbs d\nf3-D"
   },
   {
     "start": 1797.0,
-    "end": 1809.0,
-    "text": "CanI solve Ax=bfor everg Dotulinear combs.The crluuns fil3-D Space?"
-  },
-  {
-    "start": 1809.0,
     "end": 1818.0,
-    "text": "Can I sQwe Ax=b for everg b Dothe Linear Combs.gMhe ctlumns f3-D Space Foris Aanswris yES"
+    "text": "  Can I Solve Ax=b for every b\nDo the linear Combs. of The crlumns\nfill 3-D Space?\nFor This A, answor is YES"
   },
   {
     "start": 1818.0,
-    "end": 1821.0,
-    "text": "Row pictu Dothe"
+    "end": 1830.0,
+    "text": "ou pctuy 2x-y=0 2x-y Row pictur\n               -x+2y -2=-1\n4422\n                b=\n    +2calm2 Can I\nDothel\n                y=12=0 Forπ"
   },
   {
-    "start": 1827.0,
-    "end": 2310.0,
-    "text": "Dothe y=1=0"
+    "start": 1830.0,
+    "end": 1836.0,
+    "text": "Title: $x=1y=12=0$\nRow pictuy 2x-y=0 2x-y Row picture\n                39+472\n                6="
   },
   {
-    "start": 2310.0,
-    "end": 2316.0,
-    "text": "Ax=b Ax isa comb.sfcolumn"
+    "start": 1836.0,
+    "end": 1839.0,
+    "text": "Column\n         x=1y=1z=0"
   },
   {
-    "start": 2316.0,
-    "end": 2319.0,
-    "text": "Ax=b"
+    "start": 1839.0,
+    "end": 1842.0,
+    "text": "2 Columm 2\n           $x=1y=12"
   },
   {
-    "start": 2319.0,
-    "end": 2322.0,
-    "text": "Ax=b Ax isa comb."
+    "start": 1851.0,
+    "end": 1854.0,
+    "text": "  +2\ny=1z"
   },
   {
-    "start": 2322.0,
+    "start": 1854.0,
+    "end": 1911.0,
+    "text": "2x-y Row picture\n-x+2y-z=-1\n     +47=\nDo the\n $x=1y=1z="
+  },
+  {
+    "start": 1911.0,
+    "end": 1914.0,
+    "text": "X= 1"
+  },
+  {
+    "start": 1917.0,
+    "end": 1944.0,
+    "text": "Title: A=\n2x-y =O Row picture\n-x+2y-z=-1\nDo the\n $x=1y="
+  },
+  {
+    "start": 1944.0,
+    "end": 1998.0,
+    "text": "+2 Column 2\n                X= 1"
+  },
+  {
+    "start": 2001.0,
+    "end": 2007.0,
+    "text": "Title: 2x-y\nRow picture\n-x+2y-z=-1\nDo the\n $X= 1"
+  },
+  {
+    "start": 2007.0,
+    "end": 2025.0,
+    "text": "     +2\nX:"
+  },
+  {
+    "start": 2028.0,
+    "end": 2034.0,
+    "text": "Row picture\n                Can I Solve Ax=b Cor every b?\nDo the linear combs of The crlumns\n3-D Space\nFor This A answor is YES"
+  },
+  {
+    "start": 2094.0,
+    "end": 2307.0,
+    "text": "2x-y\n-x+2y"
+  },
+  {
+    "start": 2307.0,
+    "end": 2313.0,
+    "text": "Ax=bA Axisaa"
+  },
+  {
+    "start": 2313.0,
+    "end": 2328.0,
+    "text": "Ax= b Ax isa comb.8 columns"
+  },
+  {
+    "start": 2328.0,
+    "end": 2340.0,
+    "text": "comb. d Columns"
+  },
+  {
+    "start": 2340.0,
     "end": 2352.0,
-    "text": "XSa comb."
+    "text": "Ax= b Ax isa comb 8 coumns"
+  },
+  {
+    "start": 2352.0,
+    "end": 2355.0,
+    "text": "Come  Cmn"
   },
   {
     "start": 2355.0,
-    "end": 2379.0,
-    "text": "Ax isa comb."
+    "end": 2364.0,
+    "text": "Ax isa comb of col"
   },
   {
-    "start": 2379.0,
+    "start": 2367.0,
+    "end": 2370.0,
+    "text": "Ax= Ax is"
+  },
+  {
+    "start": 2370.0,
     "end": 2382.0,
-    "text": "Ax iSacomb"
+    "text": "X = Ax isa con\n       +2"
   },
   {
     "start": 2382.0,
     "end": 2388.0,
-    "text": "2000 Massachusetts Institute of Technology"
+    "text": "Massachusetts Institute of Technology"
   }
 ]

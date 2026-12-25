@@ -1,0 +1,1007 @@
+{
+ "test_video": {
+  "不用補讀": {
+   "vector": {
+    "hit1": 0.9,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.942,
+    "ms": 44.2
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.85,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.917,
+    "ms": 30.6
+   },
+   "vector→bm25": {
+    "hit1": 0.75,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.867,
+    "ms": 31.0
+   },
+   "ocr": {
+    "quality": 0.55,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": false,
+    "blocks": 4,
+    "kept": 0,
+    "dropped": []
+   }
+  },
+  "正式版": {
+   "vector": {
+    "hit1": 0.8,
+    "hit3": 0.95,
+    "hit5": 1.0,
+    "mrr": 0.887,
+    "ms": 49.9
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.75,
+    "hit3": 0.95,
+    "hit5": 1.0,
+    "mrr": 0.863,
+    "ms": 33.4
+   },
+   "vector→bm25": {
+    "hit1": 0.65,
+    "hit3": 0.95,
+    "hit5": 1.0,
+    "mrr": 0.804,
+    "ms": 31.9
+   },
+   "ocr": {
+    "quality": 0.55,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": false,
+    "blocks": 4,
+    "kept": 0,
+    "dropped": []
+   }
+  }
+ },
+ "mit_prob_l01": {
+  "正式版": {
+   "vector": {
+    "hit1": 0.65,
+    "hit3": 0.9,
+    "hit5": 0.9,
+    "mrr": 0.787,
+    "ms": 46.5
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.7,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.823,
+    "ms": 32.6
+   },
+   "vector→bm25": {
+    "hit1": 0.65,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.797,
+    "ms": 30.2
+   },
+   "ocr": {
+    "quality": 0.867,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": true,
+    "blocks": 15,
+    "kept": 15,
+    "dropped": []
+   }
+  }
+ },
+ "mit_1806_l01": {
+  "不用補讀": {
+   "vector": {
+    "hit1": 0.667,
+    "hit3": 0.722,
+    "hit5": 0.833,
+    "mrr": 0.729,
+    "ms": 47.6
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.611,
+    "hit3": 0.778,
+    "hit5": 0.889,
+    "mrr": 0.708,
+    "ms": 31.6
+   },
+   "vector→bm25": {
+    "hit1": 0.667,
+    "hit3": 0.833,
+    "hit5": 0.889,
+    "mrr": 0.739,
+    "ms": 29.8
+   },
+   "ocr": {
+    "quality": 0.495,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": false,
+    "blocks": 181,
+    "kept": 0,
+    "dropped": [
+     {
+      "start": 138.0,
+      "quality": 0.25,
+      "text": "lations,n iknows\nture\npicture"
+     },
+     {
+      "start": 141.0,
+      "quality": 0.0,
+      "text": "tons,n unknams\nsture"
+     },
+     {
+      "start": 150.0,
+      "quality": 0.0,
+      "text": "gebra"
+     },
+     {
+      "start": 153.0,
+      "quality": 0.0,
+      "text": "ebra\near Agebra\nRu/18"
+     },
+     {
+      "start": 159.0,
+      "quality": 0.0,
+      "text": "=bra 2x-y= 0"
+     },
+     {
+      "start": 162.0,
+      "quality": 0.0,
+      "text": "ebra\nYea Agebra\nLu/18.06"
+     },
+     {
+      "start": 171.0,
+      "quality": 0.2,
+      "text": "uchion Stra near Algebra ea Agebra 2x-y= 0 -x+2y}=3\n    /18.06"
+     },
+     {
+      "start": 393.0,
+      "quality": 0.0,
+      "text": "jebra -x +2y =3\n           X="
+     },
+     {
+      "start": 510.0,
+      "quality": 0.0,
+      "text": "Agebr"
+     },
+     {
+      "start": 522.0,
+      "quality": 0.25,
+      "text": "trang\nionto Li Agebra\nmit. 18.06"
+     },
+     {
+      "start": 525.0,
+      "quality": 0.0,
+      "text": "Inknowns"
+     },
+     {
+      "start": 537.0,
+      "quality": 0.0,
+      "text": "Tar Agebra -x +2y =3\n/18.06\n          AX="
+     },
+     {
+      "start": 576.0,
+      "quality": 0.0,
+      "text": "ations,n nknowns\nture\nicturo"
+     },
+     {
+      "start": 630.0,
+      "quality": 0.25,
+      "text": "Title: linear Combination of clumns\nrure AX=\nuatio unknows\ncture"
+     },
+     {
+      "start": 642.0,
+      "quality": 0.0,
+      "text": "bination\nAumns"
+     },
+     {
+      "start": 657.0,
+      "quality": 0.2,
+      "text": "Lons,n unkn\ninear Combination\nof clumns"
+     },
+     {
+      "start": 687.0,
+      "quality": 0.25,
+      "text": "Title: linear\nnowns\nColz"
+     },
+     {
+      "start": 690.0,
+      "quality": 0.0,
+      "text": "Title: x[1+\nnowns\nlineay"
+     },
+     {
+      "start": 732.0,
+      "quality": 0.25,
+      "text": "lations,n unowns\nture\npicture"
+     },
+     {
+      "start": 738.0,
+      "quality": 0.0,
+      "text": "lear ear Cal"
+     },
+     {
+      "start": 741.0,
+      "quality": 0.29,
+      "text": "near Algebra 2x-y=0 Row pictu/ 2x-y=0\nNeb.mit.celu/18.06\nture 1 X=\naquations,n us\nicture\npicture\n,tom ear Coubination"
+     },
+     {
+      "start": 744.0,
+      "quality": 0.25,
+      "text": "ear Algelra 2x-y=0 Row pictur/2x-y=0\n.mit.cdlu/18.06\n                x=\natous,n unknowms\nictute linear Coubing\nCol 1"
+     },
+     {
+      "start": 756.0,
+      "quality": 0.25,
+      "text": "Title: 1+\nlinear Com\nof caly"
+     },
+     {
+      "start": 804.0,
+      "quality": 0.25,
+      "text": "Title: 1+\n                +2 Columm 2\nlinger Combination"
+     },
+     {
+      "start": 807.0,
+      "quality": 0.0,
+      "text": "of alumns ear Cambination"
+     },
+     {
+      "start": 825.0,
+      "quality": 0.25,
+      "text": "          X=\nowns/\nrear Combination\nof alumns"
+     },
+     {
+      "start": 840.0,
+      "quality": 0.0,
+      "text": "     X=\nlinea bination"
+     },
+     {
+      "start": 858.0,
+      "quality": 0.25,
+      "text": "n unknowne\nfinear Combinal\nof columns"
+     },
+     {
+      "start": 861.0,
+      "quality": 0.0,
+      "text": "inknowns\nnear Combinatio\nof calumns"
+     },
+     {
+      "start": 867.0,
+      "quality": 0.0,
+      "text": "inknowns"
+     },
+     {
+      "start": 870.0,
+      "quality": 0.0,
+      "text": "knownc\nnear Combinatio\nof clumns"
+     },
+     {
+      "start": 873.0,
+      "quality": 0.0,
+      "text": "knowns\nCombinatio\numns"
+     },
+     {
+      "start": 882.0,
+      "quality": 0.25,
+      "text": "is,nnowns\nlinear Combinati\nof calumns"
+     },
+     {
+      "start": 885.0,
+      "quality": 0.25,
+      "text": "nunks\nRear Combinatio\nof columns"
+     },
+     {
+      "start": 888.0,
+      "quality": 0.25,
+      "text": "unknowns\nGinear Combina\nof clumns"
+     },
+     {
+      "start": 900.0,
+      "quality": 0.0,
+      "text": "AX=\n         +2 Colunn 2"
+     },
+     {
+      "start": 912.0,
+      "quality": 0.2,
+      "text": "tions,n Unous\nsture linear Com"
+     },
+     {
+      "start": 915.0,
+      "quality": 0.0,
+      "text": "lations, nknowns\nture\nicture"
+     },
+     {
+      "start": 921.0,
+      "quality": 0.25,
+      "text": "Title: of clumns\ninknowns\nar Combination"
+     },
+     {
+      "start": 987.0,
+      "quality": 0.0,
+      "text": "2 Colun 2"
+     },
+     {
+      "start": 1020.0,
+      "quality": 0.0,
+      "text": "Title: 2x-y\n-x+2y-z=-1\nA="
+     },
+     {
+      "start": 1638.0,
+      "quality": 0.0,
+      "text": "Colunn 2\n             X= $y="
+     },
+     {
+      "start": 1665.0,
+      "quality": 0.0,
+      "text": "Colunn ?"
+     },
+     {
+      "start": 1683.0,
+      "quality": 0.0,
+      "text": "+2 Colu"
+     },
+     {
+      "start": 1755.0,
+      "quality": 0.0,
+      "text": "Doth"
+     },
+     {
+      "start": 1773.0,
+      "quality": 0.0,
+      "text": "Title: A=\nDo H\nZ="
+     },
+     {
+      "start": 1839.0,
+      "quality": 0.0,
+      "text": "2 Columm 2\n           $x=1y=12"
+     },
+     {
+      "start": 2307.0,
+      "quality": 0.0,
+      "text": "Ax=bA Axisaa"
+     },
+     {
+      "start": 2340.0,
+      "quality": 0.0,
+      "text": "Ax= b Ax isa comb 8 coumns"
+     },
+     {
+      "start": 2355.0,
+      "quality": 0.0,
+      "text": "Ax isa comb of col"
+     },
+     {
+      "start": 2370.0,
+      "quality": 0.0,
+      "text": "X = Ax isa con\n       +2"
+     },
+     {
+      "start": 2382.0,
+      "quality": 0.0,
+      "text": "Massachusetts Institute of Technology"
+     }
+    ]
+   }
+  },
+  "正式版": {
+   "vector": {
+    "hit1": 0.5,
+    "hit3": 0.778,
+    "hit5": 0.778,
+    "mrr": 0.645,
+    "ms": 46.1
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.611,
+    "hit3": 0.833,
+    "hit5": 0.889,
+    "mrr": 0.72,
+    "ms": 32.1
+   },
+   "vector→bm25": {
+    "hit1": 0.778,
+    "hit3": 0.778,
+    "hit5": 0.889,
+    "mrr": 0.806,
+    "ms": 29.8
+   },
+   "ocr": {
+    "quality": 0.495,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": false,
+    "blocks": 181,
+    "kept": 0,
+    "dropped": [
+     {
+      "start": 138.0,
+      "quality": 0.25,
+      "text": "lations,n iknows\nture\npicture"
+     },
+     {
+      "start": 141.0,
+      "quality": 0.0,
+      "text": "tons,n unknams\nsture"
+     },
+     {
+      "start": 150.0,
+      "quality": 0.0,
+      "text": "gebra"
+     },
+     {
+      "start": 153.0,
+      "quality": 0.0,
+      "text": "ebra\near Agebra\nRu/18"
+     },
+     {
+      "start": 159.0,
+      "quality": 0.0,
+      "text": "=bra 2x-y= 0"
+     },
+     {
+      "start": 162.0,
+      "quality": 0.0,
+      "text": "ebra\nYea Agebra\nLu/18.06"
+     },
+     {
+      "start": 171.0,
+      "quality": 0.2,
+      "text": "uchion Stra near Algebra ea Agebra 2x-y= 0 -x+2y}=3\n    /18.06"
+     },
+     {
+      "start": 393.0,
+      "quality": 0.0,
+      "text": "jebra -x +2y =3\n           X="
+     },
+     {
+      "start": 510.0,
+      "quality": 0.0,
+      "text": "Agebr"
+     },
+     {
+      "start": 522.0,
+      "quality": 0.25,
+      "text": "trang\nionto Li Agebra\nmit. 18.06"
+     },
+     {
+      "start": 525.0,
+      "quality": 0.0,
+      "text": "Inknowns"
+     },
+     {
+      "start": 537.0,
+      "quality": 0.0,
+      "text": "Tar Agebra -x +2y =3\n/18.06\n          AX="
+     },
+     {
+      "start": 576.0,
+      "quality": 0.0,
+      "text": "ations,n nknowns\nture\nicturo"
+     },
+     {
+      "start": 630.0,
+      "quality": 0.25,
+      "text": "Title: linear Combination of clumns\nrure AX=\nuatio unknows\ncture"
+     },
+     {
+      "start": 642.0,
+      "quality": 0.0,
+      "text": "bination\nAumns"
+     },
+     {
+      "start": 657.0,
+      "quality": 0.2,
+      "text": "Lons,n unkn\ninear Combination\nof clumns"
+     },
+     {
+      "start": 687.0,
+      "quality": 0.25,
+      "text": "Title: linear\nnowns\nColz"
+     },
+     {
+      "start": 690.0,
+      "quality": 0.0,
+      "text": "Title: x[1+\nnowns\nlineay"
+     },
+     {
+      "start": 732.0,
+      "quality": 0.25,
+      "text": "lations,n unowns\nture\npicture"
+     },
+     {
+      "start": 738.0,
+      "quality": 0.0,
+      "text": "lear ear Cal"
+     },
+     {
+      "start": 741.0,
+      "quality": 0.29,
+      "text": "near Algebra 2x-y=0 Row pictu/ 2x-y=0\nNeb.mit.celu/18.06\nture 1 X=\naquations,n us\nicture\npicture\n,tom ear Coubination"
+     },
+     {
+      "start": 744.0,
+      "quality": 0.25,
+      "text": "ear Algelra 2x-y=0 Row pictur/2x-y=0\n.mit.cdlu/18.06\n                x=\natous,n unknowms\nictute linear Coubing\nCol 1"
+     },
+     {
+      "start": 756.0,
+      "quality": 0.25,
+      "text": "Title: 1+\nlinear Com\nof caly"
+     },
+     {
+      "start": 804.0,
+      "quality": 0.25,
+      "text": "Title: 1+\n                +2 Columm 2\nlinger Combination"
+     },
+     {
+      "start": 807.0,
+      "quality": 0.0,
+      "text": "of alumns ear Cambination"
+     },
+     {
+      "start": 825.0,
+      "quality": 0.25,
+      "text": "          X=\nowns/\nrear Combination\nof alumns"
+     },
+     {
+      "start": 840.0,
+      "quality": 0.0,
+      "text": "     X=\nlinea bination"
+     },
+     {
+      "start": 858.0,
+      "quality": 0.25,
+      "text": "n unknowne\nfinear Combinal\nof columns"
+     },
+     {
+      "start": 861.0,
+      "quality": 0.0,
+      "text": "inknowns\nnear Combinatio\nof calumns"
+     },
+     {
+      "start": 867.0,
+      "quality": 0.0,
+      "text": "inknowns"
+     },
+     {
+      "start": 870.0,
+      "quality": 0.0,
+      "text": "knownc\nnear Combinatio\nof clumns"
+     },
+     {
+      "start": 873.0,
+      "quality": 0.0,
+      "text": "knowns\nCombinatio\numns"
+     },
+     {
+      "start": 882.0,
+      "quality": 0.25,
+      "text": "is,nnowns\nlinear Combinati\nof calumns"
+     },
+     {
+      "start": 885.0,
+      "quality": 0.25,
+      "text": "nunks\nRear Combinatio\nof columns"
+     },
+     {
+      "start": 888.0,
+      "quality": 0.25,
+      "text": "unknowns\nGinear Combina\nof clumns"
+     },
+     {
+      "start": 900.0,
+      "quality": 0.0,
+      "text": "AX=\n         +2 Colunn 2"
+     },
+     {
+      "start": 912.0,
+      "quality": 0.2,
+      "text": "tions,n Unous\nsture linear Com"
+     },
+     {
+      "start": 915.0,
+      "quality": 0.0,
+      "text": "lations, nknowns\nture\nicture"
+     },
+     {
+      "start": 921.0,
+      "quality": 0.25,
+      "text": "Title: of clumns\ninknowns\nar Combination"
+     },
+     {
+      "start": 987.0,
+      "quality": 0.0,
+      "text": "2 Colun 2"
+     },
+     {
+      "start": 1020.0,
+      "quality": 0.0,
+      "text": "Title: 2x-y\n-x+2y-z=-1\nA="
+     },
+     {
+      "start": 1638.0,
+      "quality": 0.0,
+      "text": "Colunn 2\n             X= $y="
+     },
+     {
+      "start": 1665.0,
+      "quality": 0.0,
+      "text": "Colunn ?"
+     },
+     {
+      "start": 1683.0,
+      "quality": 0.0,
+      "text": "+2 Colu"
+     },
+     {
+      "start": 1755.0,
+      "quality": 0.0,
+      "text": "Doth"
+     },
+     {
+      "start": 1773.0,
+      "quality": 0.0,
+      "text": "Title: A=\nDo H\nZ="
+     },
+     {
+      "start": 1839.0,
+      "quality": 0.0,
+      "text": "2 Columm 2\n           $x=1y=12"
+     },
+     {
+      "start": 2307.0,
+      "quality": 0.0,
+      "text": "Ax=bA Axisaa"
+     },
+     {
+      "start": 2340.0,
+      "quality": 0.0,
+      "text": "Ax= b Ax isa comb 8 coumns"
+     },
+     {
+      "start": 2355.0,
+      "quality": 0.0,
+      "text": "Ax isa comb of col"
+     },
+     {
+      "start": 2370.0,
+      "quality": 0.0,
+      "text": "X = Ax isa con\n       +2"
+     },
+     {
+      "start": 2382.0,
+      "quality": 0.0,
+      "text": "Massachusetts Institute of Technology"
+     }
+    ]
+   }
+  }
+ },
+ "lecture2": {
+  "正式版": {
+   "vector": {
+    "hit1": 0.733,
+    "hit3": 0.933,
+    "hit5": 0.967,
+    "mrr": 0.835,
+    "ms": 40.8
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.6,
+    "hit3": 0.867,
+    "hit5": 0.967,
+    "mrr": 0.739,
+    "ms": 32.4
+   },
+   "vector→bm25": {
+    "hit1": 0.6,
+    "hit3": 0.9,
+    "hit5": 0.967,
+    "mrr": 0.745,
+    "ms": 30.2
+   },
+   "ocr": {
+    "quality": 0.699,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": true,
+    "blocks": 28,
+    "kept": 28,
+    "dropped": []
+   }
+  }
+ },
+ "ntu_cs_12": {
+  "不用補讀": {
+   "vector": {
+    "hit1": 0.56,
+    "hit3": 0.92,
+    "hit5": 1.0,
+    "mrr": 0.745,
+    "ms": 42.7
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.52,
+    "hit3": 0.96,
+    "hit5": 1.0,
+    "mrr": 0.73,
+    "ms": 32.7
+   },
+   "vector→bm25": {
+    "hit1": 0.56,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.74,
+    "ms": 30.3
+   },
+   "ocr": {
+    "quality": 0.559,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": false,
+    "blocks": 52,
+    "kept": 0,
+    "dropped": [
+     {
+      "start": 15.0,
+      "quality": 0.12,
+      "text": "Title: Taiwan Evolutionary Intelligence Laboratory\nTanoliraMan university\nDepartment of Electrical Engineering\nNational "
+     },
+     {
+      "start": 1713.0,
+      "quality": 0.0,
+      "text": "Naiionai Tnlwan University\n(umbers))"
+     },
+     {
+      "start": 1716.0,
+      "quality": 0.0,
+      "text": "National Taiwan Univer\nF(x,1)"
+     },
+     {
+      "start": 1728.0,
+      "quality": 0.0,
+      "text": "National TalwanrUnlversiy"
+     },
+     {
+      "start": 1881.0,
+      "quality": 0.0,
+      "text": "Natlonal Taiwan Univers\nnbers))\n                (fxy)"
+     },
+     {
+      "start": 1887.0,
+      "quality": 0.0,
+      "text": "Title: f(x,1)\nNational Taiwan Univ\nbers))"
+     },
+     {
+      "start": 1890.0,
+      "quality": 0.0,
+      "text": "Natlonal Talwan University"
+     },
+     {
+      "start": 1902.0,
+      "quality": 0.29,
+      "text": "Title: •OOP (object-oriented programming)\nNatlonal Taiwan UniveiEll. seWape\nAbstraction\nInformation hiding\n-Encapsulatio"
+     },
+     {
+      "start": 2316.0,
+      "quality": 0.2,
+      "text": "Title: and data types onstants and literals ssignment and operators\nariables\nstru ucture\nontrol\nomments"
+     },
+     {
+      "start": 4380.0,
+      "quality": 0.0,
+      "text": "Frooess National Taiwan Unive\no Lexocal anayzer idenying tokens. o Parser identityngsyntax& senarics"
+     },
+     {
+      "start": 4383.0,
+      "quality": 0.0,
+      "text": "Title: rmsd N\nNational Taiwan University\n     TO-U YU (NTUEE)"
+     },
+     {
+      "start": 4386.0,
+      "quality": 0.0,
+      "text": "mod N"
+     },
+     {
+      "start": 4482.0,
+      "quality": 0.0,
+      "text": "NationalTaiwan university\n  (NTUEE)"
+     },
+     {
+      "start": 4743.0,
+      "quality": 0.0,
+      "text": "ational Taiwan Universlty"
+     }
+    ]
+   }
+  },
+  "正式版": {
+   "vector": {
+    "hit1": 0.56,
+    "hit3": 0.88,
+    "hit5": 1.0,
+    "mrr": 0.73,
+    "ms": 43.2
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.48,
+    "hit3": 0.96,
+    "hit5": 1.0,
+    "mrr": 0.697,
+    "ms": 32.0
+   },
+   "vector→bm25": {
+    "hit1": 0.56,
+    "hit3": 0.96,
+    "hit5": 1.0,
+    "mrr": 0.757,
+    "ms": 30.7
+   },
+   "ocr": {
+    "quality": 0.559,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": false,
+    "blocks": 52,
+    "kept": 0,
+    "dropped": [
+     {
+      "start": 15.0,
+      "quality": 0.12,
+      "text": "Title: Taiwan Evolutionary Intelligence Laboratory\nTanoliraMan university\nDepartment of Electrical Engineering\nNational "
+     },
+     {
+      "start": 1713.0,
+      "quality": 0.0,
+      "text": "Naiionai Tnlwan University\n(umbers))"
+     },
+     {
+      "start": 1716.0,
+      "quality": 0.0,
+      "text": "National Taiwan Univer\nF(x,1)"
+     },
+     {
+      "start": 1728.0,
+      "quality": 0.0,
+      "text": "National TalwanrUnlversiy"
+     },
+     {
+      "start": 1881.0,
+      "quality": 0.0,
+      "text": "Natlonal Taiwan Univers\nnbers))\n                (fxy)"
+     },
+     {
+      "start": 1887.0,
+      "quality": 0.0,
+      "text": "Title: f(x,1)\nNational Taiwan Univ\nbers))"
+     },
+     {
+      "start": 1890.0,
+      "quality": 0.0,
+      "text": "Natlonal Talwan University"
+     },
+     {
+      "start": 1902.0,
+      "quality": 0.29,
+      "text": "Title: •OOP (object-oriented programming)\nNatlonal Taiwan UniveiEll. seWape\nAbstraction\nInformation hiding\n-Encapsulatio"
+     },
+     {
+      "start": 2316.0,
+      "quality": 0.2,
+      "text": "Title: and data types onstants and literals ssignment and operators\nariables\nstru ucture\nontrol\nomments"
+     },
+     {
+      "start": 4380.0,
+      "quality": 0.0,
+      "text": "Frooess National Taiwan Unive\no Lexocal anayzer idenying tokens. o Parser identityngsyntax& senarics"
+     },
+     {
+      "start": 4383.0,
+      "quality": 0.0,
+      "text": "Title: rmsd N\nNational Taiwan University\n     TO-U YU (NTUEE)"
+     },
+     {
+      "start": 4386.0,
+      "quality": 0.0,
+      "text": "mod N"
+     },
+     {
+      "start": 4482.0,
+      "quality": 0.0,
+      "text": "NationalTaiwan university\n  (NTUEE)"
+     },
+     {
+      "start": 4743.0,
+      "quality": 0.0,
+      "text": "ational Taiwan Universlty"
+     }
+    ]
+   }
+  }
+ },
+ "ntu_zhuangzi_01": {
+  "正式版": {
+   "vector": {
+    "hit1": 0.636,
+    "hit3": 0.864,
+    "hit5": 0.909,
+    "mrr": 0.76,
+    "ms": 46.2
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.636,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.758,
+    "ms": 33.5
+   },
+   "vector→bm25": {
+    "hit1": 0.682,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.78,
+    "ms": 31.2
+   },
+   "ocr": {
+    "quality": 0.897,
+    "min_quality": 0.3,
+    "video_min_quality": 0.6,
+    "slides_used": true,
+    "blocks": 208,
+    "kept": 200,
+    "dropped": [
+     {
+      "start": 6.0,
+      "quality": 0.0,
+      "text": "NationalTaiwanUniversity"
+     },
+     {
+      "start": 12.0,
+      "quality": 0.2,
+      "text": "Zhuangzi Posture,Awareness, and Sentiment"
+     },
+     {
+      "start": 1212.0,
+      "quality": 0.2,
+      "text": "Zhuangzi Posture, Awareness, and Sentiment"
+     },
+     {
+      "start": 2097.0,
+      "quality": 0.0,
+      "text": "Posture,Av"
+     },
+     {
+      "start": 2100.0,
+      "quality": 0.2,
+      "text": "Zhuangzi Posture,Awareness, and Sentiment"
+     },
+     {
+      "start": 2895.0,
+      "quality": 0.0,
+      "text": "Posture,Aw."
+     },
+     {
+      "start": 2898.0,
+      "quality": 0.2,
+      "text": "Zhuangzi Posture,Awareness, and Sentiment"
+     },
+     {
+      "start": 3576.0,
+      "quality": 0.2,
+      "text": "Zhuangzi Posture, Awareness, and Sentiment"
+     }
+    ]
+   }
+  }
+ }
+}

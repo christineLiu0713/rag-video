@@ -1,0 +1,26 @@
+{
+  "video": "test_video",
+  "model": "gemini-3.5-flash-lite",
+  "frames": [
+    {
+      "frame": "frame_0012.jpg",
+      "start": 30,
+      "end": 60,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 101computing.net Body: File Edit Search View Project Run Tools Help 5for counter in range1,5 print(\"Hello World\") Python Interpreter *** Python 3.3.5 v3.3.5:62cf4e77f785 Mar 9 201410:3712 [MSC v.1600 32 bit Intel] on win32.*** Remote Interpreter Reinit",
+      "text": "```python\n1 #For Loops - 1 minute video tutorial by 101computing.net\n2\n3 print(\"---- For Loop ----\")\n4\n5 for counter in range(1,5):\n6     print(\"Hello World\")\n7\n8 print(\"---- The End ----\")\n```\n\nThe code inside a for loop is indented to the right.",
+      "in_tokens": 1229,
+      "out_tokens": 79,
+      "seconds": 2.7
+    },
+    {
+      "frame": "frame_0041.jpg",
+      "start": 120,
+      "end": 150,
+      "ocr_text": "Title: Both lines 6 and 7 are indented to the right. Body: File Edit Search View Project Run Tools Help 1#For Loops - 1 minute video tutorial by 10icomputing.net 3print----ForLoop ---- 5for counter in range1,5): print(\"Hello World\") print(counter) print ***Python 3.3.5 v3.3.5:62cf4e77t785Mar 9 20141",
+      "text": "```python\n#For Loops - 1 minute video tutorial by 101computing.net\n\nprint(\"---- For Loop ----\")\n\nfor counter in range(1,5):\n    print(\"Hello World\")\n    print(counter)\n\nprint(\"---- The End ----\")\n```\n\nLine 9 is not indented:\nIt does not belong to the for loop.",
+      "in_tokens": 1229,
+      "out_tokens": 79,
+      "seconds": 2.2
+    }
+  ]
+}

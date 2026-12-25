@@ -22,16 +22,16 @@
     "compute_type": "int8_float32"
   },
   "ocr": {
-    "seconds": 125.7,
+    "seconds": 231.1,
     "screenshots": 796,
-    "ocr_calls": 349,
+    "ocr_calls": 519,
     "adaptive": true,
     "slide_match": "tokens",
-    "text_blocks": 97,
+    "text_blocks": 181,
     "overlays_removed": 0,
     "workers": 1,
     "threads": 8,
-    "total_sec_incl_model_load": 140.6
+    "total_sec_incl_model_load": 251.7
   },
   "steps": {
     "extract": {

@@ -1,0 +1,127 @@
+{
+  "video": "test_video",
+  "language": "en",
+  "window_sec": 30,
+  "weights": {
+    "missing": 0.45,
+    "garbage": 0.2,
+    "symbols": 0.15,
+    "cue": 0.2
+  },
+  "picked": [
+    {
+      "frame": "frame_0012.jpg",
+      "start": 30,
+      "end": 60,
+      "ink": 0.1337,
+      "ocr_chars": 313,
+      "garbage": 0.5,
+      "symbols": 0.045,
+      "cue": 0,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 101computing.net Body: File Edit Search View Project Run Tools Help 5for counter in range1,5 print(\"Hello World\") Python Interpreter *** Python 3.3.5 v3.3.5:62cf4e77f785 Mar 9 201410:3712 [MSC v.1600 32 bit Intel] on win32.*** Remote Interpreter Reinit",
+      "missing": 0.16,
+      "score": 0.232,
+      "reason": "garbage"
+    },
+    {
+      "frame": "frame_0041.jpg",
+      "start": 120,
+      "end": 150,
+      "ink": 0.1508,
+      "ocr_chars": 640,
+      "garbage": 0.418,
+      "symbols": 0.056,
+      "cue": 2,
+      "ocr_text": "Title: Both lines 6 and 7 are indented to the right. Body: File Edit Search View Project Run Tools Help 1#For Loops - 1 minute video tutorial by 10icomputing.net 3print----ForLoop ---- 5for counter in range1,5): print(\"Hello World\") print(counter) print ***Python 3.3.5 v3.3.5:62cf4e77t785Mar 9 20141",
+      "missing": 0.16,
+      "score": 0.409,
+      "reason": "cue"
+    }
+  ],
+  "all": [
+    {
+      "frame": "frame_0006.jpg",
+      "start": 0,
+      "end": 30,
+      "ink": 0.1191,
+      "ocr_chars": 313,
+      "garbage": 0.5,
+      "symbols": 0.045,
+      "cue": 1,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 101computing.net Body: File Edit Search View Project Run Tools Help 5for counter in range1,5 print(\"Hello World\") Python Interpreter *** Python 3.3.5 v3.3.5:62cf4e77f785 Mar 9 201410:3712 [MSC v.1600 32 bit Intel] on win32.*** Remote Interpreter Reinit",
+      "missing": 0.0,
+      "score": 0.197,
+      "reason": "garbage"
+    },
+    {
+      "frame": "frame_0012.jpg",
+      "start": 30,
+      "end": 60,
+      "ink": 0.1337,
+      "ocr_chars": 313,
+      "garbage": 0.5,
+      "symbols": 0.045,
+      "cue": 0,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 101computing.net Body: File Edit Search View Project Run Tools Help 5for counter in range1,5 print(\"Hello World\") Python Interpreter *** Python 3.3.5 v3.3.5:62cf4e77f785 Mar 9 201410:3712 [MSC v.1600 32 bit Intel] on win32.*** Remote Interpreter Reinit",
+      "missing": 0.16,
+      "score": 0.232,
+      "reason": "garbage"
+    },
+    {
+      "frame": "frame_0026.jpg",
+      "start": 60,
+      "end": 90,
+      "ink": 0.1402,
+      "ocr_chars": 313,
+      "garbage": 0.5,
+      "symbols": 0.045,
+      "cue": 0,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 101computing.net Body: File Edit Search View Project Run Tools Help 5for counter in range1,5 print(\"Hello World\") Python Interpreter *** Python 3.3.5 v3.3.5:62cf4e77f785 Mar 9 201410:3712 [MSC v.1600 32 bit Intel] on win32.*** Remote Interpreter Reinit",
+      "missing": 0.36,
+      "score": 0.352,
+      "reason": "missing"
+    },
+    {
+      "frame": "frame_0040.jpg",
+      "start": 90,
+      "end": 120,
+      "ink": 0.1545,
+      "ocr_chars": 696,
+      "garbage": 0.45,
+      "symbols": 0.057,
+      "cue": 1,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 101computing.net Body: File Edit Search View Project Run Tools Help 5for counter in range1,5 print(\"Hello World\") Python Interpreter *** Python 3.3.5 v3.3.5:62cf4e77f785 Mar 9 201410:3712 [MSC v.1600 32 bit Intel] on win32.*** Remote Interpreter Reinit",
+      "missing": 0.0,
+      "score": 0.307,
+      "reason": "symbols"
+    },
+    {
+      "frame": "frame_0041.jpg",
+      "start": 120,
+      "end": 150,
+      "ink": 0.1508,
+      "ocr_chars": 640,
+      "garbage": 0.418,
+      "symbols": 0.056,
+      "cue": 2,
+      "ocr_text": "Title: Both lines 6 and 7 are indented to the right. Body: File Edit Search View Project Run Tools Help 1#For Loops - 1 minute video tutorial by 10icomputing.net 3print----ForLoop ---- 5for counter in range1,5): print(\"Hello World\") print(counter) print ***Python 3.3.5 v3.3.5:62cf4e77t785Mar 9 20141",
+      "missing": 0.16,
+      "score": 0.409,
+      "reason": "cue"
+    },
+    {
+      "frame": "frame_0056.jpg",
+      "start": 150,
+      "end": 180,
+      "ink": 0.1359,
+      "ocr_chars": 328,
+      "garbage": 0.509,
+      "symbols": 0.03,
+      "cue": 0,
+      "ocr_text": "Title: 1#For Loops - 1 minute video tutorial by 10lcomputing.net print(\"Hello World\") print(counter) Body: File Edit Search View Project Run Tools Help 5for counter in range1,5: Python Interpreter Remote Interpreter Reinitialized*** For Loop Hello world Hello world Hello world Hello world The End --",
+      "missing": 0.16,
+      "score": 0.174,
+      "reason": "garbage"
+    }
+  ]
+}

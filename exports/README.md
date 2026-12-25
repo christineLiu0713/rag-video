@@ -6,8 +6,8 @@ rag-video 處理好的 6 支課程影片（約 5 小時，中英文各有），�
 重新產生（處理新影片後）：
 
 ```
-python export_dataset.py                       # 全部影片
-python export_dataset.py --only mit_prob_l01   # 只匯出某幾支
+python 1_video/code/export_dataset.py                       # 全部影片
+python 1_video/code/export_dataset.py --only mit_prob_l01   # 只匯出某幾支
 ```
 
 ## 內容

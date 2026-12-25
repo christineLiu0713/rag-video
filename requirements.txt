@@ -8,7 +8,10 @@ google-genai
 psutil
 Pillow
 numpy
-opencc-python-reimplemented   # 選用：關鍵字搜尋時繁簡視為同一個字
+opencc-python-reimplemented   # 繁簡轉換（關鍵字搜尋、中文 OCR、逐字稿）
+deep-translator               # 關鍵字翻譯（免費 Google 翻譯，需要網路）
+pypinyin                      # 中文錯字修正：讀音比對
+sentencepiece                 # 本機翻譯（MarianMT）需要
 
 # OCR 另外裝在系統 Python（py -3.11），避免和 PyTorch 的 CUDA DLL 衝突：
 #   py -3.11 -m pip install paddlepaddle==3.2.2 paddleocr==3.7.0

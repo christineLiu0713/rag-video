@@ -1,0 +1,500 @@
+{
+ "test_video": {
+  "block0.5": {
+   "chunks": 5,
+   "slides_kept": 3,
+   "ocr_quality": 0.55,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.8,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.892,
+    "ms": 42.5
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.75,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.875,
+    "ms": 30.4
+   },
+   "vector→bm25": {
+    "hit1": 0.7,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.842,
+    "ms": 761.0
+   }
+  },
+  "gate0.6": {
+   "chunks": 4,
+   "slides_kept": 0,
+   "ocr_quality": 0.55,
+   "slides_used": false,
+   "vector": {
+    "hit1": 0.9,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.942,
+    "ms": 41.4
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.85,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.917,
+    "ms": 29.9
+   },
+   "vector→bm25": {
+    "hit1": 0.75,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.867,
+    "ms": 30.1
+   }
+  },
+  "baseline": {
+   "chunks": 5,
+   "slides_kept": 4,
+   "ocr_quality": 0.55,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.8,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.892,
+    "ms": 42.2
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.75,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.875,
+    "ms": 30.1
+   },
+   "vector→bm25": {
+    "hit1": 0.7,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.842,
+    "ms": 30.1
+   }
+  }
+ },
+ "mit_prob_l01": {
+  "block0.5": {
+   "chunks": 96,
+   "slides_kept": 15,
+   "ocr_quality": 0.867,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.65,
+    "hit3": 0.9,
+    "hit5": 0.9,
+    "mrr": 0.787,
+    "ms": 47.1
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.7,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.823,
+    "ms": 32.0
+   },
+   "vector→bm25": {
+    "hit1": 0.65,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.797,
+    "ms": 744.2
+   }
+  },
+  "gate0.6": {
+   "chunks": 96,
+   "slides_kept": 15,
+   "ocr_quality": 0.867,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.65,
+    "hit3": 0.9,
+    "hit5": 0.9,
+    "mrr": 0.787,
+    "ms": 47.5
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.7,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.823,
+    "ms": 32.6
+   },
+   "vector→bm25": {
+    "hit1": 0.65,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.797,
+    "ms": 31.3
+   }
+  },
+  "baseline": {
+   "chunks": 96,
+   "slides_kept": 15,
+   "ocr_quality": 0.867,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.65,
+    "hit3": 0.9,
+    "hit5": 0.9,
+    "mrr": 0.787,
+    "ms": 47.3
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.7,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.823,
+    "ms": 31.9
+   },
+   "vector→bm25": {
+    "hit1": 0.65,
+    "hit3": 0.95,
+    "hit5": 0.95,
+    "mrr": 0.797,
+    "ms": 30.8
+   }
+  }
+ },
+ "mit_1806_l01": {
+  "block0.5": {
+   "chunks": 71,
+   "slides_kept": 101,
+   "ocr_quality": 0.495,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.5,
+    "hit3": 0.667,
+    "hit5": 0.722,
+    "mrr": 0.615,
+    "ms": 52.0
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.444,
+    "hit3": 0.778,
+    "hit5": 0.778,
+    "mrr": 0.606,
+    "ms": 32.7
+   },
+   "vector→bm25": {
+    "hit1": 0.444,
+    "hit3": 0.778,
+    "hit5": 0.778,
+    "mrr": 0.611,
+    "ms": 888.5
+   }
+  },
+  "gate0.6": {
+   "chunks": 55,
+   "slides_kept": 0,
+   "ocr_quality": 0.495,
+   "slides_used": false,
+   "vector": {
+    "hit1": 0.667,
+    "hit3": 0.722,
+    "hit5": 0.833,
+    "mrr": 0.729,
+    "ms": 46.0
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.611,
+    "hit3": 0.778,
+    "hit5": 0.889,
+    "mrr": 0.708,
+    "ms": 31.3
+   },
+   "vector→bm25": {
+    "hit1": 0.667,
+    "hit3": 0.833,
+    "hit5": 0.889,
+    "mrr": 0.739,
+    "ms": 30.2
+   }
+  },
+  "baseline": {
+   "chunks": 73,
+   "slides_kept": 129,
+   "ocr_quality": 0.495,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.556,
+    "hit3": 0.722,
+    "hit5": 0.722,
+    "mrr": 0.674,
+    "ms": 49.4
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.5,
+    "hit3": 0.778,
+    "hit5": 0.778,
+    "mrr": 0.654,
+    "ms": 31.6
+   },
+   "vector→bm25": {
+    "hit1": 0.5,
+    "hit3": 0.778,
+    "hit5": 0.889,
+    "mrr": 0.664,
+    "ms": 30.3
+   }
+  }
+ },
+ "lecture2": {
+  "block0.5": {
+   "chunks": 64,
+   "slides_kept": 26,
+   "ocr_quality": 0.699,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.7,
+    "hit3": 0.933,
+    "hit5": 0.967,
+    "mrr": 0.818,
+    "ms": 42.6
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.6,
+    "hit3": 0.867,
+    "hit5": 0.933,
+    "mrr": 0.738,
+    "ms": 32.0
+   },
+   "vector→bm25": {
+    "hit1": 0.6,
+    "hit3": 0.9,
+    "hit5": 0.967,
+    "mrr": 0.75,
+    "ms": 31.2
+   }
+  },
+  "gate0.6": {
+   "chunks": 65,
+   "slides_kept": 28,
+   "ocr_quality": 0.699,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.733,
+    "hit3": 0.933,
+    "hit5": 0.967,
+    "mrr": 0.835,
+    "ms": 43.1
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.6,
+    "hit3": 0.867,
+    "hit5": 0.967,
+    "mrr": 0.739,
+    "ms": 32.1
+   },
+   "vector→bm25": {
+    "hit1": 0.6,
+    "hit3": 0.9,
+    "hit5": 0.967,
+    "mrr": 0.745,
+    "ms": 30.4
+   }
+  },
+  "baseline": {
+   "chunks": 65,
+   "slides_kept": 28,
+   "ocr_quality": 0.699,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.733,
+    "hit3": 0.933,
+    "hit5": 0.967,
+    "mrr": 0.835,
+    "ms": 41.6
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.6,
+    "hit3": 0.867,
+    "hit5": 0.967,
+    "mrr": 0.739,
+    "ms": 32.2
+   },
+   "vector→bm25": {
+    "hit1": 0.6,
+    "hit3": 0.9,
+    "hit5": 0.967,
+    "mrr": 0.745,
+    "ms": 30.0
+   }
+  }
+ },
+ "ntu_cs_12": {
+  "block0.5": {
+   "chunks": 124,
+   "slides_kept": 28,
+   "ocr_quality": 0.559,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.56,
+    "hit3": 0.84,
+    "hit5": 0.88,
+    "mrr": 0.721,
+    "ms": 44.4
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.52,
+    "hit3": 0.8,
+    "hit5": 0.92,
+    "mrr": 0.676,
+    "ms": 32.5
+   },
+   "vector→bm25": {
+    "hit1": 0.52,
+    "hit3": 0.84,
+    "hit5": 0.92,
+    "mrr": 0.694,
+    "ms": 634.5
+   }
+  },
+  "gate0.6": {
+   "chunks": 122,
+   "slides_kept": 0,
+   "ocr_quality": 0.559,
+   "slides_used": false,
+   "vector": {
+    "hit1": 0.56,
+    "hit3": 0.92,
+    "hit5": 1.0,
+    "mrr": 0.745,
+    "ms": 45.0
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.52,
+    "hit3": 0.96,
+    "hit5": 1.0,
+    "mrr": 0.73,
+    "ms": 32.4
+   },
+   "vector→bm25": {
+    "hit1": 0.56,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.74,
+    "ms": 31.1
+   }
+  },
+  "baseline": {
+   "chunks": 125,
+   "slides_kept": 38,
+   "ocr_quality": 0.559,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.64,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "mrr": 0.807,
+    "ms": 45.0
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.56,
+    "hit3": 0.92,
+    "hit5": 1.0,
+    "mrr": 0.733,
+    "ms": 31.7
+   },
+   "vector→bm25": {
+    "hit1": 0.52,
+    "hit3": 0.96,
+    "hit5": 1.0,
+    "mrr": 0.73,
+    "ms": 30.8
+   }
+  }
+ },
+ "ntu_zhuangzi_01": {
+  "block0.5": {
+   "chunks": 123,
+   "slides_kept": 200,
+   "ocr_quality": 0.897,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.636,
+    "hit3": 0.864,
+    "hit5": 0.909,
+    "mrr": 0.76,
+    "ms": 52.6
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.636,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.758,
+    "ms": 32.6
+   },
+   "vector→bm25": {
+    "hit1": 0.682,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.78,
+    "ms": 682.8
+   }
+  },
+  "gate0.6": {
+   "chunks": 123,
+   "slides_kept": 200,
+   "ocr_quality": 0.897,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.636,
+    "hit3": 0.864,
+    "hit5": 0.909,
+    "mrr": 0.76,
+    "ms": 47.0
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.636,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.758,
+    "ms": 32.7
+   },
+   "vector→bm25": {
+    "hit1": 0.682,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.78,
+    "ms": 31.2
+   }
+  },
+  "baseline": {
+   "chunks": 123,
+   "slides_kept": 200,
+   "ocr_quality": 0.897,
+   "slides_used": true,
+   "vector": {
+    "hit1": 0.636,
+    "hit3": 0.864,
+    "hit5": 0.909,
+    "mrr": 0.76,
+    "ms": 47.3
+   },
+   "hybrid (top10, w=1)": {
+    "hit1": 0.636,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.758,
+    "ms": 32.9
+   },
+   "vector→bm25": {
+    "hit1": 0.682,
+    "hit3": 0.909,
+    "hit5": 0.909,
+    "mrr": 0.78,
+    "ms": 31.5
+   }
+  }
+ }
+}

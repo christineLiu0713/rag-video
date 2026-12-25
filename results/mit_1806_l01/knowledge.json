@@ -1,0 +1,1088 @@
+{
+ "lecture": {
+  "id": "mit_1806_l01",
+  "chunks": 55
+ },
+ "segments": [
+  {
+   "chunk": "mit_1806_l01_001",
+   "start": 8.9,
+   "end": 57.0,
+   "label": "admin",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_002",
+   "start": 53.7,
+   "end": 100.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_003",
+   "start": 97.0,
+   "end": 145.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_004",
+   "start": 141.3,
+   "end": 186.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_005",
+   "start": 182.3,
+   "end": 228.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_006",
+   "start": 225.8,
+   "end": 273.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_007",
+   "start": 270.2,
+   "end": 316.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_008",
+   "start": 314.7,
+   "end": 364.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_009",
+   "start": 361.3,
+   "end": 408.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_010",
+   "start": 402.6,
+   "end": 448.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_011",
+   "start": 446.8,
+   "end": 497.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_012",
+   "start": 491.5,
+   "end": 536.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_013",
+   "start": 533.5,
+   "end": 582.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_014",
+   "start": 576.5,
+   "end": 622.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_015",
+   "start": 617.4,
+   "end": 663.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_016",
+   "start": 658.6,
+   "end": 707.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_017",
+   "start": 703.1,
+   "end": 748.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_018",
+   "start": 744.9,
+   "end": 790.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_019",
+   "start": 789.4,
+   "end": 834.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_020",
+   "start": 830.8,
+   "end": 879.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_021",
+   "start": 873.3,
+   "end": 921.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_022",
+   "start": 918.3,
+   "end": 967.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_023",
+   "start": 958.9,
+   "end": 1004.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_024",
+   "start": 1001.5,
+   "end": 1048.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_025",
+   "start": 1046.3,
+   "end": 1094.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_026",
+   "start": 1089.5,
+   "end": 1138.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_027",
+   "start": 1131.7,
+   "end": 1177.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_028",
+   "start": 1172.2,
+   "end": 1220.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_029",
+   "start": 1217.0,
+   "end": 1263.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_030",
+   "start": 1257.9,
+   "end": 1306.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_031",
+   "start": 1301.9,
+   "end": 1349.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_032",
+   "start": 1347.1,
+   "end": 1395.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_033",
+   "start": 1392.0,
+   "end": 1437.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_034",
+   "start": 1432.8,
+   "end": 1477.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_035",
+   "start": 1473.2,
+   "end": 1520.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_036",
+   "start": 1516.0,
+   "end": 1562.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_037",
+   "start": 1558.9,
+   "end": 1605.8,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_038",
+   "start": 1602.9,
+   "end": 1650.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_039",
+   "start": 1647.0,
+   "end": 1693.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_040",
+   "start": 1691.4,
+   "end": 1745.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_041",
+   "start": 1733.1,
+   "end": 1778.4,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_042",
+   "start": 1775.0,
+   "end": 1823.2,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_043",
+   "start": 1819.6,
+   "end": 1868.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_044",
+   "start": 1864.3,
+   "end": 1910.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_045",
+   "start": 1908.4,
+   "end": 1957.6,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_046",
+   "start": 1951.1,
+   "end": 1998.0,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_047",
+   "start": 1994.8,
+   "end": 2044.5,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_048",
+   "start": 2039.9,
+   "end": 2085.3,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_049",
+   "start": 2080.9,
+   "end": 2126.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_050",
+   "start": 2121.8,
+   "end": 2167.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_051",
+   "start": 2166.2,
+   "end": 2212.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_052",
+   "start": 2210.4,
+   "end": 2255.9,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_053",
+   "start": 2253.5,
+   "end": 2299.1,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_054",
+   "start": 2296.2,
+   "end": 2341.7,
+   "label": "teaching",
+   "reviewed": false
+  },
+  {
+   "chunk": "mit_1806_l01_055",
+   "start": 2334.5,
+   "end": 2380.2,
+   "label": "teaching",
+   "reviewed": false
+  }
+ ],
+ "topics": [
+  {
+   "id": "t_01",
+   "lecture": "mit_1806_l01",
+   "title": "線性方程式與矩陣形式",
+   "start": 53.7,
+   "end": 273.1,
+   "chunks": [
+    "mit_1806_l01_002",
+    "mit_1806_l01_003",
+    "mit_1806_l01_004",
+    "mit_1806_l01_005",
+    "mit_1806_l01_006"
+   ],
+   "concepts": [
+    "c_01",
+    "c_02",
+    "c_03"
+   ]
+  },
+  {
+   "id": "t_02",
+   "lecture": "mit_1806_l01",
+   "title": "二元一次方程式的列觀點",
+   "start": 270.2,
+   "end": 497.1,
+   "chunks": [
+    "mit_1806_l01_007",
+    "mit_1806_l01_008",
+    "mit_1806_l01_009",
+    "mit_1806_l01_010",
+    "mit_1806_l01_011"
+   ],
+   "concepts": [
+    "c_02"
+   ]
+  },
+  {
+   "id": "t_03",
+   "lecture": "mit_1806_l01",
+   "title": "二元一次方程式的行觀點與線性組合",
+   "start": 491.5,
+   "end": 834.6,
+   "chunks": [
+    "mit_1806_l01_012",
+    "mit_1806_l01_013",
+    "mit_1806_l01_014",
+    "mit_1806_l01_015",
+    "mit_1806_l01_016",
+    "mit_1806_l01_017",
+    "mit_1806_l01_018",
+    "mit_1806_l01_019"
+   ],
+   "concepts": [
+    "c_03"
+   ]
+  },
+  {
+   "id": "t_04",
+   "lecture": "mit_1806_l01",
+   "title": "線性組合與行觀點",
+   "start": 830.8,
+   "end": 921.6,
+   "chunks": [
+    "mit_1806_l01_020",
+    "mit_1806_l01_021"
+   ],
+   "concepts": [
+    "c_07"
+   ]
+  },
+  {
+   "id": "t_05",
+   "lecture": "mit_1806_l01",
+   "title": "三維空間中的三元一次方程式與平面",
+   "start": 918.3,
+   "end": 1177.6,
+   "chunks": [
+    "mit_1806_l01_022",
+    "mit_1806_l01_023",
+    "mit_1806_l01_024",
+    "mit_1806_l01_025",
+    "mit_1806_l01_026",
+    "mit_1806_l01_027"
+   ],
+   "concepts": [
+    "c_04"
+   ]
+  },
+  {
+   "id": "t_06",
+   "lecture": "mit_1806_l01",
+   "title": "三元一次方程式的列觀點與行觀點比較",
+   "start": 1172.2,
+   "end": 1477.9,
+   "chunks": [
+    "mit_1806_l01_028",
+    "mit_1806_l01_029",
+    "mit_1806_l01_030",
+    "mit_1806_l01_031",
+    "mit_1806_l01_032",
+    "mit_1806_l01_033",
+    "mit_1806_l01_034"
+   ],
+   "concepts": [
+    "c_02",
+    "c_03"
+   ]
+  },
+  {
+   "id": "t_07",
+   "lecture": "mit_1806_l01",
+   "title": "矩陣方程式的解與行組合的對應",
+   "start": 1473.2,
+   "end": 1562.4,
+   "chunks": [
+    "mit_1806_l01_035",
+    "mit_1806_l01_036"
+   ],
+   "concepts": [
+    "c_07"
+   ]
+  },
+  {
+   "id": "t_08",
+   "lecture": "mit_1806_l01",
+   "title": "矩陣是否可逆與所有右側項求解",
+   "start": 1558.9,
+   "end": 1957.6,
+   "chunks": [
+    "mit_1806_l01_037",
+    "mit_1806_l01_038",
+    "mit_1806_l01_039",
+    "mit_1806_l01_040",
+    "mit_1806_l01_041",
+    "mit_1806_l01_042",
+    "mit_1806_l01_043",
+    "mit_1806_l01_044",
+    "mit_1806_l01_045"
+   ],
+   "concepts": [
+    "c_07",
+    "c_06",
+    "c_05"
+   ]
+  },
+  {
+   "id": "t_09",
+   "lecture": "mit_1806_l01",
+   "title": "高維度空間與矩陣行觀點的推廣",
+   "start": 1951.1,
+   "end": 2126.1,
+   "chunks": [
+    "mit_1806_l01_046",
+    "mit_1806_l01_047",
+    "mit_1806_l01_048",
+    "mit_1806_l01_049"
+   ],
+   "concepts": [
+    "c_07",
+    "c_05"
+   ]
+  },
+  {
+   "id": "t_10",
+   "lecture": "mit_1806_l01",
+   "title": "矩陣與向量的相乘方法",
+   "start": 2121.8,
+   "end": 2380.2,
+   "chunks": [
+    "mit_1806_l01_050",
+    "mit_1806_l01_051",
+    "mit_1806_l01_052",
+    "mit_1806_l01_053",
+    "mit_1806_l01_054",
+    "mit_1806_l01_055"
+   ],
+   "concepts": [
+    "c_05",
+    "c_06"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c_01",
+   "name": "線性方程式的矩陣形式",
+   "aliases": [
+    "matrix form"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_02",
+   "name": "列觀點",
+   "aliases": [
+    "row picture"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_03",
+   "name": "行觀點",
+   "aliases": [
+    "column picture"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_04",
+   "name": "三元一次方程式的幾何意義",
+   "aliases": [
+    "three equations and three unknowns",
+    "三元一次方程式"
+   ],
+   "importance": 2,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_05",
+   "name": "非奇異矩陣",
+   "aliases": [
+    "non-singular matrix",
+    "non-singular"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_06",
+   "name": "矩陣與向量相乘",
+   "aliases": [
+    "matrix times a vector",
+    "matrix times vector"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  },
+  {
+   "id": "c_07",
+   "name": "線性組合",
+   "aliases": [
+    "linear combination",
+    "linear combinations"
+   ],
+   "importance": 3,
+   "source": "ai",
+   "reviewed": false
+  }
+ ],
+ "points": [
+  {
+   "id": "p_001",
+   "concept": "c_01",
+   "topic": "t_01",
+   "text": "線性代數的基本問題是求解一組線性方程式。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_002"
+   ],
+   "start": 53.7,
+   "end": 100.6
+  },
+  {
+   "id": "p_002",
+   "concept": "c_02",
+   "topic": "t_01",
+   "text": "列觀點是指一次看一個方程式的圖形表示方式。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_003",
+    "mit_1806_l01_007"
+   ],
+   "start": 97.0,
+   "end": 145.0
+  },
+  {
+   "id": "p_003",
+   "concept": "c_03",
+   "topic": "t_01",
+   "text": "行觀點是指同時考慮矩陣中各個行向量的觀點。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_003",
+    "mit_1806_l01_012",
+    "mit_1806_l01_013"
+   ],
+   "start": 97.0,
+   "end": 145.0
+  },
+  {
+   "id": "p_004",
+   "concept": "c_01",
+   "topic": "t_01",
+   "text": "係數矩陣包含方程式中的所有係數。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_004",
+    "mit_1806_l01_005"
+   ],
+   "start": 141.3,
+   "end": 186.8
+  },
+  {
+   "id": "p_005",
+   "concept": "c_01",
+   "topic": "t_01",
+   "text": "未知數可以表示為一個含有兩個分量的向量 x。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_005"
+   ],
+   "start": 182.3,
+   "end": 228.2
+  },
+  {
+   "id": "p_006",
+   "concept": "c_01",
+   "topic": "t_01",
+   "text": "線性方程式可以寫成矩陣形式 Ax 等於 b。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_006"
+   ],
+   "start": 225.8,
+   "end": 273.1
+  },
+  {
+   "id": "p_007",
+   "concept": "c_02",
+   "topic": "t_02",
+   "text": "二元一次方程式的圖形是一條直線。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_008"
+   ],
+   "start": 314.7,
+   "end": 364.7
+  },
+  {
+   "id": "p_008",
+   "concept": "c_02",
+   "topic": "t_02",
+   "text": "點座標 1 和 2 可以滿足方程式 2x 減 y 等於 0。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_008"
+   ],
+   "start": 314.7,
+   "end": 364.7
+  },
+  {
+   "id": "p_009",
+   "concept": "c_02",
+   "topic": "t_02",
+   "text": "當 y 等於 0 時，方程式負 x 加 2y 等於 3 的 x 值為負 3。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_009",
+    "mit_1806_l01_010"
+   ],
+   "start": 361.3,
+   "end": 408.2
+  },
+  {
+   "id": "p_010",
+   "concept": "c_02",
+   "topic": "t_02",
+   "text": "x 等於 1 且 y 等於 2 的點同時位於兩條直線上，因此是方程組的解。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_011"
+   ],
+   "start": 446.8,
+   "end": 497.1
+  },
+  {
+   "id": "p_011",
+   "concept": "c_03",
+   "topic": "t_03",
+   "text": "矩陣的行向量乘以係數後相加稱為線性組合。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_014"
+   ],
+   "start": 576.5,
+   "end": 622.3
+  },
+  {
+   "id": "p_012",
+   "concept": "c_03",
+   "topic": "t_03",
+   "text": "第一行向量為 2 和負 1。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_016"
+   ],
+   "start": 658.6,
+   "end": 707.3
+  },
+  {
+   "id": "p_013",
+   "concept": "c_03",
+   "topic": "t_03",
+   "text": "第二行向量為負 1 和 2。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_016"
+   ],
+   "start": 658.6,
+   "end": 707.3
+  },
+  {
+   "id": "p_014",
+   "concept": "c_03",
+   "topic": "t_03",
+   "text": "藉由將第一行向量乘以 1 並加上兩個第二行向量，可以得到右側向量 0 和 3。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_017",
+    "mit_1806_l01_019"
+   ],
+   "start": 703.1,
+   "end": 748.9
+  },
+  {
+   "id": "p_015",
+   "concept": "c_07",
+   "topic": "t_04",
+   "text": "矩陣與向量相乘可以用矩陣各行的線性組合來解釋。",
+   "kind": "application",
+   "chunks": [
+    "mit_1806_l01_020"
+   ],
+   "start": 830.8,
+   "end": 879.8
+  },
+  {
+   "id": "p_016",
+   "concept": "c_07",
+   "topic": "t_04",
+   "text": "二維平面上的兩個非平行行向量之所有線性組合可以填滿整個平面。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_021"
+   ],
+   "start": 873.3,
+   "end": 921.6
+  },
+  {
+   "id": "p_017",
+   "concept": "c_04",
+   "topic": "t_05",
+   "text": "三元一次方程式系統可以在三維空間中透過列觀點與行觀點來理解。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_022",
+    "mit_1806_l01_023"
+   ],
+   "start": 918.3,
+   "end": 967.6
+  },
+  {
+   "id": "p_018",
+   "concept": "c_04",
+   "topic": "t_05",
+   "text": "含有三個未知數的三元一次方程式組可以用三維空間中的矩陣 A 和向量 b 來表示。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_024"
+   ],
+   "start": 1001.5,
+   "end": 1048.7
+  },
+  {
+   "id": "p_019",
+   "concept": "c_04",
+   "topic": "t_05",
+   "text": "在三維空間中，線性方程式的圖形是一個平面。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_027"
+   ],
+   "start": 1131.7,
+   "end": 1177.6
+  },
+  {
+   "id": "p_020",
+   "concept": "c_02",
+   "topic": "t_06",
+   "text": "在三元一次方程式中，每一個方程式在三維空間中代表一個平面。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_028"
+   ],
+   "start": 1172.2,
+   "end": 1220.2
+  },
+  {
+   "id": "p_021",
+   "concept": "c_02",
+   "topic": "t_06",
+   "text": "當方程式的個數增加到三個平面時，三張平面相交於一個點，該交點即為方程式的解。",
+   "kind": "application",
+   "chunks": [
+    "mit_1806_l01_029",
+    "mit_1806_l01_030"
+   ],
+   "start": 1217.0,
+   "end": 1263.6
+  },
+  {
+   "id": "p_022",
+   "concept": "c_03",
+   "topic": "t_06",
+   "text": "行觀點將矩陣方程式視為矩陣各行向量的線性組合來產生等號右側的向量。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_032",
+    "mit_1806_l01_034"
+   ],
+   "start": 1347.1,
+   "end": 1395.6
+  },
+  {
+   "id": "p_023",
+   "concept": "c_07",
+   "topic": "t_07",
+   "text": "當方程式的右側向量等於矩陣的第三個行向量時，其解為 x等於零、y等於零且 z等於一。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_035"
+   ],
+   "start": 1473.2,
+   "end": 1520.2
+  },
+  {
+   "id": "p_024",
+   "concept": "c_07",
+   "topic": "t_07",
+   "text": "消去法是系統化求解線性方程式的方法。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_036"
+   ],
+   "start": 1516.0,
+   "end": 1562.4
+  },
+  {
+   "id": "p_025",
+   "concept": "c_07",
+   "topic": "t_08",
+   "text": "當改變方程式的右側向量為前兩個行向量相加時，其解變為 x等於一、y等於一且 z等於零。",
+   "kind": "example",
+   "chunks": [
+    "mit_1806_l01_038",
+    "mit_1806_l01_039"
+   ],
+   "start": 1602.9,
+   "end": 1650.9
+  },
+  {
+   "id": "p_026",
+   "concept": "c_06",
+   "topic": "t_08",
+   "text": "當矩陣乘以向量時，結果是矩陣各行向量的線性組合。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_041"
+   ],
+   "start": 1733.1,
+   "end": 1778.4
+  },
+  {
+   "id": "p_027",
+   "concept": "c_05",
+   "topic": "t_08",
+   "text": "當矩陣的行向量不在同一個平面上時，其線性組合可以填滿整個三維空間，這樣的矩陣稱為非奇異矩陣或可逆矩陣。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_042",
+    "mit_1806_l01_044"
+   ],
+   "start": 1775.0,
+   "end": 1823.2
+  },
+  {
+   "id": "p_028",
+   "concept": "c_05",
+   "topic": "t_08",
+   "text": "若矩陣的三個行向量落在同一個平面上，則無法對每一個右側向量都求出解，此時矩陣為奇異矩陣且不可逆。",
+   "kind": "application",
+   "chunks": [
+    "mit_1806_l01_044",
+    "mit_1806_l01_045"
+   ],
+   "start": 1864.3,
+   "end": 1910.3
+  },
+  {
+   "id": "p_029",
+   "concept": "c_07",
+   "topic": "t_09",
+   "text": "當有九個方程式和九個未知數時，會產生九個行向量，並在九維空間中尋找這些行向量的線性組合以對應至正確的右側向量 B。",
+   "kind": "application",
+   "chunks": [
+    "mit_1806_l01_046"
+   ],
+   "start": 1951.1,
+   "end": 1998.0
+  },
+  {
+   "id": "p_030",
+   "concept": "c_05",
+   "topic": "t_09",
+   "text": "隨機選取的 9 階矩陣通常是好的、非奇異的且可逆的。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_047"
+   ],
+   "start": 1994.8,
+   "end": 2044.5
+  },
+  {
+   "id": "p_031",
+   "concept": "c_07",
+   "topic": "t_09",
+   "text": "九個行向量的所有線性組合非常有可能填滿整個九維空間。",
+   "kind": "application",
+   "chunks": [
+    "mit_1806_l01_048"
+   ],
+   "start": 2039.9,
+   "end": 2085.3
+  },
+  {
+   "id": "p_032",
+   "concept": "c_05",
+   "topic": "t_10",
+   "text": "當非奇異矩陣運作正常時，每一個右側向量 B 皆可被求解得到。",
+   "kind": "application",
+   "chunks": [
+    "mit_1806_l01_050"
+   ],
+   "start": 2121.8,
+   "end": 2167.9
+  },
+  {
+   "id": "p_033",
+   "concept": "c_06",
+   "topic": "t_10",
+   "text": "系統的矩陣形式方程式可寫作矩陣 A 乘以向量 x 等於右側向量 B。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_050"
+   ],
+   "start": 2121.8,
+   "end": 2167.9
+  },
+  {
+   "id": "p_034",
+   "concept": "c_06",
+   "topic": "t_10",
+   "text": "矩陣與向量相乘的一種方法是以行為單位，將矩陣的各個行向量以向量的各個分量作為係數進行線性組合。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_051",
+    "mit_1806_l01_052",
+    "mit_1806_l01_054"
+   ],
+   "start": 2166.2,
+   "end": 2212.7
+  },
+  {
+   "id": "p_035",
+   "concept": "c_06",
+   "topic": "t_10",
+   "text": "矩陣與向量相乘的另一種方法是以列為單位，利用矩陣的每一列與向量計算點積來得到結果的分量。",
+   "kind": "definition",
+   "chunks": [
+    "mit_1806_l01_053"
+   ],
+   "start": 2253.5,
+   "end": 2299.1
+  }
+ ]
+}
