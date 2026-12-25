@@ -86,7 +86,7 @@ def apply(video, course=False, restore=False):
         (folder / "_rebuild").unlink()
         updated.append(v)
         if (folder / "knowledge.json").exists():
-            print(f"[{v}] 逐字稿改了，知識分層和題目要重新產生才會更新（3_quiz/run/run_quiz.bat）")
+            print(f"[{v}] 逐字稿改了，知識分層和題目要重新產生才會更新")
     if updated:
         run(["1_video/code/build_library.py"], ROOT / "output")
         print(f"完成：{'、'.join(updated)} 的逐字稿和搜尋資料都更新了")

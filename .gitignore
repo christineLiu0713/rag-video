@@ -24,3 +24,8 @@ _to_delete/
 library/
 cache/
 work/
+
+# Quiz backup version: local only, not shared
+3_quiz/
+results/*/knowledge.*
+results/*/quiz.*

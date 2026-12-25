@@ -20,9 +20,6 @@ rag-video-main/
 │   └─ run/          run_pipeline.bat、run_read_frames.bat、export_dataset.bat、check_gpu.bat
 ├─ 2_search_qa/      檢索與問答
 │   └─ code/         hybrid.py、translate.py、search.py（檢索）；rag.py、answer.py（問答）
-├─ 3_quiz/           知識分層與出題
-│   ├─ code/         knowledge.py、quiz.py
-│   └─ run/          run_quiz.bat
 ├─ 4_evaluation/     測試與實驗
 │   ├─ code/         eval_search.py、eval_answer.py、eval_transcript.py、rag_final.py、prepare_testset.py
 │   ├─ run/          run_rag_final.bat、run_answer_eval.bat、run_testset.bat、prepare_testset.bat
@@ -63,8 +60,6 @@ rag-video-main/
 | `4_evaluation/code/eval_search.py` | 用標好答案的題目比較 vector / bm25 / hybrid 的 Hit@1、Hit@3、MRR | 題目檔 + 資料庫 → `eval_result.md`、`eval_detail.csv` |
 | `5_review/code/review.py` | 老師審核：列出可能聽錯的詞，記錄「對／不對／自己輸入」 | `whisper_raw.json` → `review.json`、術語表 |
 | `5_review/code/apply_review.py` | 把術語表套用到已處理好的影片，不用重跑語音辨識 | → `whisper.json`、`chunks.jsonl`、資料庫 |
-| `3_quiz/code/knowledge.py` | 簡易版知識分層：主題 → 概念 → 知識點（Gemini） | `chunks.jsonl` → `knowledge.json`、`knowledge.md` |
-| `3_quiz/code/quiz.py` | 簡易版出題：四選一選擇題、自動檢查、弱點 | `knowledge.json` → `quiz.json`、`quiz.md` |
 | `.gitignore` | 排除 `venv/`、`output/`、影片、截圖、資料庫與金鑰檔，避免上傳 | — |
 
 `extract.py` 的選項：
