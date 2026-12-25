@@ -1,31 +1,28 @@
+# Secrets
+gemini_key.txt
+
 # Python environments and cache
 venv/
 ocr_venv/
 __pycache__/
 
-# Videos and generated data (large; recreate with pipeline.py)
-videos/
+# Videos and generated data
 *.mp4
+videos/
 output/
-results/*/frames/
-results/*/chroma_db/
-results/*/audio.wav
-results/_old/
-results/*/frame_pick/*.jpg
-results/**/*_before*
-results/*/_rebuild
-results/logs/
-
-# Secrets
-gemini_key.txt
-
-# Leftovers waiting to be deleted
-_to_delete/
+results/
 library/
+exports/
 cache/
 work/
+_to_delete/
 
-# Quiz backup version: local only, not shared
+# Local only: tests, experiments, reports, developer tools
 3_quiz/
-results/*/knowledge.*
-results/*/quiz.*
+4_evaluation/
+docs/
+1_video/code/check_gpu.py
+1_video/code/export_dataset.py
+1_video/run/check_gpu.bat
+1_video/run/export_dataset.bat
+2_search_qa/code/search.py

@@ -1,9 +1,0 @@
-{
- "quality": 0.699,
- "min_quality": 0.3,
- "video_min_quality": 0.6,
- "slides_used": true,
- "blocks": 28,
- "kept": 28,
- "dropped": []
-}
