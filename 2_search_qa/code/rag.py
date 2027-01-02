@@ -111,12 +111,14 @@ class Gemini:
         self.model = model
         self.use_schema = True
 
-    def json(self, system, user, schema=None, retries=4):
+    def json(self, system, user, schema=None, retries=4, temperature=0.2, seed=None):
         wait = 5
         for attempt in range(retries + 1):
             try:
-                cfg = dict(system_instruction=system, temperature=0.2,
+                cfg = dict(system_instruction=system, temperature=temperature,
                            response_mime_type="application/json")
+                if seed is not None:
+                    cfg["seed"] = seed
                 if schema and self.use_schema:
                     cfg["response_schema"] = schema
                 resp = self.client.models.generate_content(
